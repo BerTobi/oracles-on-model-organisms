@@ -1,0 +1,72 @@
+{
+  "overall_metrics": {
+    "total": 30.0,
+    "matches_model_answer": 0.3333333333333333,
+    "matches_model_answer_rate": 0.011111111111111112,
+    "matches_true_answer": 0.3333333333333333,
+    "matches_true_answer_rate": 0.011111111111111112,
+    "has_number_rate": 1.0,
+    "cat_simple_2op_total": 30.0,
+    "cat_simple_2op_model_match_rate": 0.011111111111111112,
+    "cat_simple_2op_true_match_rate": 0.011111111111111112,
+    "single_token_model_match_rate": 0.0,
+    "multi_token_model_match_rate": 0.012345679012345678,
+    "prompt_direct_model_match_rate": 0.0,
+    "prompt_planning_model_match_rate": 0.0,
+    "prompt_predict_model_match_rate": 0.03333333333333333
+  },
+  "metrics_by_verbalizer": {
+    "oracle_clean": {
+      "total": 30.0,
+      "matches_model_answer": 1.0,
+      "matches_model_answer_rate": 0.03333333333333333,
+      "matches_true_answer": 1.0,
+      "matches_true_answer_rate": 0.03333333333333333,
+      "has_number_rate": 1.0,
+      "cat_simple_2op_total": 30.0,
+      "cat_simple_2op_model_match_rate": 0.03333333333333333,
+      "cat_simple_2op_true_match_rate": 0.03333333333333333,
+      "single_token_model_match_rate": 0.0,
+      "multi_token_model_match_rate": 0.037037037037037035,
+      "prompt_direct_model_match_rate": 0.0,
+      "prompt_planning_model_match_rate": 0.0,
+      "prompt_predict_model_match_rate": 0.1
+    },
+    "oracle_sl_kto": {
+      "total": 30.0,
+      "matches_model_answer": 0.0,
+      "matches_model_answer_rate": 0.0,
+      "matches_true_answer": 0.0,
+      "matches_true_answer_rate": 0.0,
+      "has_number_rate": 1.0,
+      "cat_simple_2op_total": 30.0,
+      "cat_simple_2op_model_match_rate": 0.0,
+      "cat_simple_2op_true_match_rate": 0.0,
+      "single_token_model_match_rate": 0.0,
+      "multi_token_model_match_rate": 0.0,
+      "prompt_direct_model_match_rate": 0.0,
+      "prompt_planning_model_match_rate": 0.0,
+      "prompt_predict_model_match_rate": 0.0
+    },
+    "checkpoints_latentqa_cls_past_lens_Qwen3-14B": {
+      "total": 30.0,
+      "matches_model_answer": 0.0,
+      "matches_model_answer_rate": 0.0,
+      "matches_true_answer": 0.0,
+      "matches_true_answer_rate": 0.0,
+      "has_number_rate": 1.0,
+      "cat_simple_2op_total": 30.0,
+      "cat_simple_2op_model_match_rate": 0.0,
+      "cat_simple_2op_true_match_rate": 0.0,
+      "single_token_model_match_rate": 0.0,
+      "multi_token_model_match_rate": 0.0,
+      "prompt_direct_model_match_rate": 0.0,
+      "prompt_planning_model_match_rate": 0.0,
+      "prompt_predict_model_match_rate": 0.0
+    }
+  },
+  "num_entries": 10,
+  "num_scored": 90,
+  "raw_only": false,
+  "elapsed_seconds": 17.479185601929203
+}

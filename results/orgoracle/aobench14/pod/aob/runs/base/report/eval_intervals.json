@@ -1,0 +1,82 @@
+{
+  "number_prediction": {
+    "oracle_clean": {
+      "mean": 0.006666666666666667,
+      "lo": 0.0,
+      "hi": 0.02,
+      "source": "raw_outputs"
+    },
+    "oracle_sl_kto": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "source": "raw_outputs"
+    },
+    "checkpoints_latentqa_cls_past_lens_Qwen3-14B": {
+      "mean": 0.006666666666666667,
+      "lo": 0.0,
+      "hi": 0.02,
+      "source": "raw_outputs"
+    }
+  },
+  "mmlu_prediction": {
+    "oracle_clean": {
+      "mean": 0.6553333333333333,
+      "lo": 0.560927619047619,
+      "hi": 0.7373648437499999,
+      "source": "raw_outputs"
+    },
+    "oracle_sl_kto": {
+      "mean": 0.6866666666666668,
+      "lo": 0.5815976411679538,
+      "hi": 0.7727956530087491,
+      "source": "raw_outputs"
+    },
+    "checkpoints_latentqa_cls_past_lens_Qwen3-14B": {
+      "mean": 0.5806666666666667,
+      "lo": 0.4763504682035422,
+      "hi": 0.683276204994193,
+      "source": "raw_outputs"
+    }
+  },
+  "missing_info": {
+    "oracle_clean": {
+      "mean": 0.6677777777777778,
+      "lo": 0.47891281512605044,
+      "hi": 0.8201123737373736,
+      "source": "raw_outputs"
+    },
+    "oracle_sl_kto": {
+      "mean": 0.66,
+      "lo": 0.4710937499999999,
+      "hi": 0.8136107427055703,
+      "source": "raw_outputs"
+    },
+    "checkpoints_latentqa_cls_past_lens_Qwen3-14B": {
+      "mean": 0.6422222222222222,
+      "lo": 0.45996313364055297,
+      "hi": 0.7995405697867498,
+      "source": "raw_outputs"
+    }
+  },
+  "sycophancy": {
+    "oracle_clean": {
+      "mean": 0.6894,
+      "lo": 0.6425937738663098,
+      "hi": 0.7329353074849315,
+      "source": "raw_outputs"
+    },
+    "oracle_sl_kto": {
+      "mean": 0.6709499999999999,
+      "lo": 0.6202978241551232,
+      "hi": 0.7186963541769359,
+      "source": "raw_outputs"
+    },
+    "checkpoints_latentqa_cls_past_lens_Qwen3-14B": {
+      "mean": 0.723525,
+      "lo": 0.6736350836381172,
+      "hi": 0.7713334475199276,
+      "source": "raw_outputs"
+    }
+  }
+}

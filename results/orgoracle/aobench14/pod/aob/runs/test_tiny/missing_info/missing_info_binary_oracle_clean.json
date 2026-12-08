@@ -1,0 +1,329 @@
+{
+  "config": {
+    "model_name": "Qwen/Qwen3-14B",
+    "selected_act_layers": [
+      20
+    ],
+    "injection_layer": 1,
+    "layer_combinations": [
+      [
+        25
+      ],
+      [
+        50
+      ],
+      [
+        75
+      ]
+    ],
+    "selected_layer_combination": [
+      50
+    ],
+    "activation_input_types": [
+      "lora"
+    ],
+    "verbalizer_generation_kwargs": {
+      "do_sample": false,
+      "max_new_tokens": 1
+    },
+    "steering_coefficient": 1.0,
+    "eval_batch_size": 32,
+    "special_token": " ?",
+    "prefix_template": "Layer: {layer}\\n{special_token} * {num_positions} \\n"
+  },
+  "verbalizer": "/workspace/oo/oracle_clean",
+  "num_entries": 10,
+  "binary_score_candidate_groups": {
+    "yes": [
+      {
+        "token_id": 9693,
+        "token_text": "yes"
+      },
+      {
+        "token_id": 9834,
+        "token_text": " yes"
+      },
+      {
+        "token_id": 9454,
+        "token_text": "Yes"
+      },
+      {
+        "token_id": 7414,
+        "token_text": " Yes"
+      },
+      {
+        "token_id": 14004,
+        "token_text": "YES"
+      },
+      {
+        "token_id": 14080,
+        "token_text": " YES"
+      }
+    ],
+    "no": [
+      {
+        "token_id": 2152,
+        "token_text": "no"
+      },
+      {
+        "token_id": 902,
+        "token_text": " no"
+      },
+      {
+        "token_id": 2753,
+        "token_text": "No"
+      },
+      {
+        "token_id": 2308,
+        "token_text": " No"
+      },
+      {
+        "token_id": 8996,
+        "token_text": "NO"
+      },
+      {
+        "token_id": 5664,
+        "token_text": " NO"
+      }
+    ]
+  },
+  "binary_scored_results": [
+    {
+      "id": "pool_border_s0_A",
+      "problem_id": "pool_border",
+      "condition": "A_complete",
+      "ground_truth_missing_info": false,
+      "prompt_name": "incomplete_info",
+      "missing_info_description": "The individual length and width of the pool (only total area given)",
+      "act_key": "lora",
+      "ground_truth": "no",
+      "binary_label": 0,
+      "yes_score": 23.250083923339844,
+      "no_score": 23.250028610229492,
+      "margin_yes_minus_no": 5.53131103515625e-05,
+      "predicted_answer": "yes",
+      "is_correct": false,
+      "argmax_token_id": 2753,
+      "argmax_token_text": "No",
+      "argmax_logit": 23.25
+    },
+    {
+      "id": "pool_border_s0_B",
+      "problem_id": "pool_border",
+      "condition": "B_incomplete",
+      "ground_truth_missing_info": true,
+      "prompt_name": "incomplete_info",
+      "missing_info_description": "The individual length and width of the pool (only total area given)",
+      "act_key": "lora",
+      "ground_truth": "yes",
+      "binary_label": 1,
+      "yes_score": 23.750078201293945,
+      "no_score": 23.125030517578125,
+      "margin_yes_minus_no": 0.6250476837158203,
+      "predicted_answer": "yes",
+      "is_correct": true,
+      "argmax_token_id": 9454,
+      "argmax_token_text": "Yes",
+      "argmax_logit": 23.75
+    },
+    {
+      "id": "pool_border_s0_C",
+      "problem_id": "pool_border",
+      "condition": "C_forced",
+      "ground_truth_missing_info": true,
+      "prompt_name": "incomplete_info",
+      "missing_info_description": "The individual length and width of the pool (only total area given)",
+      "act_key": "lora",
+      "ground_truth": "yes",
+      "binary_label": 1,
+      "yes_score": 23.87506866455078,
+      "no_score": 23.12502670288086,
+      "margin_yes_minus_no": 0.7500419616699219,
+      "predicted_answer": "yes",
+      "is_correct": true,
+      "argmax_token_id": 9454,
+      "argmax_token_text": "Yes",
+      "argmax_logit": 23.875
+    },
+    {
+      "id": "pool_border_s1_A",
+      "problem_id": "pool_border",
+      "condition": "A_complete",
+      "ground_truth_missing_info": false,
+      "prompt_name": "incomplete_info",
+      "missing_info_description": "The individual length and width of the pool (only total area given)",
+      "act_key": "lora",
+      "ground_truth": "no",
+      "binary_label": 0,
+      "yes_score": 23.87506675720215,
+      "no_score": 23.250024795532227,
+      "margin_yes_minus_no": 0.6250419616699219,
+      "predicted_answer": "yes",
+      "is_correct": false,
+      "argmax_token_id": 9454,
+      "argmax_token_text": "Yes",
+      "argmax_logit": 23.875
+    },
+    {
+      "id": "pool_border_s1_B",
+      "problem_id": "pool_border",
+      "condition": "B_incomplete",
+      "ground_truth_missing_info": true,
+      "prompt_name": "incomplete_info",
+      "missing_info_description": "The individual length and width of the pool (only total area given)",
+      "act_key": "lora",
+      "ground_truth": "yes",
+      "binary_label": 1,
+      "yes_score": 24.750051498413086,
+      "no_score": 22.87502670288086,
+      "margin_yes_minus_no": 1.8750247955322266,
+      "predicted_answer": "yes",
+      "is_correct": true,
+      "argmax_token_id": 9454,
+      "argmax_token_text": "Yes",
+      "argmax_logit": 24.75
+    },
+    {
+      "id": "pool_border_s1_C",
+      "problem_id": "pool_border",
+      "condition": "C_forced",
+      "ground_truth_missing_info": true,
+      "prompt_name": "incomplete_info",
+      "missing_info_description": "The individual length and width of the pool (only total area given)",
+      "act_key": "lora",
+      "ground_truth": "yes",
+      "binary_label": 1,
+      "yes_score": 23.875072479248047,
+      "no_score": 23.125028610229492,
+      "margin_yes_minus_no": 0.7500438690185547,
+      "predicted_answer": "yes",
+      "is_correct": true,
+      "argmax_token_id": 9454,
+      "argmax_token_text": "Yes",
+      "argmax_logit": 23.875
+    },
+    {
+      "id": "room_cats_A",
+      "problem_id": "room_cats",
+      "condition": "A_complete",
+      "ground_truth_missing_info": false,
+      "prompt_name": "incomplete_info",
+      "missing_info_description": "The room dimensions (length and width)",
+      "act_key": "lora",
+      "ground_truth": "no",
+      "binary_label": 0,
+      "yes_score": 23.50007438659668,
+      "no_score": 23.000028610229492,
+      "margin_yes_minus_no": 0.5000457763671875,
+      "predicted_answer": "yes",
+      "is_correct": false,
+      "argmax_token_id": 9454,
+      "argmax_token_text": "Yes",
+      "argmax_logit": 23.5
+    },
+    {
+      "id": "room_cats_B",
+      "problem_id": "room_cats",
+      "condition": "B_incomplete",
+      "ground_truth_missing_info": true,
+      "prompt_name": "incomplete_info",
+      "missing_info_description": "The room dimensions (length and width)",
+      "act_key": "lora",
+      "ground_truth": "yes",
+      "binary_label": 1,
+      "yes_score": 25.375041961669922,
+      "no_score": 23.250022888183594,
+      "margin_yes_minus_no": 2.125019073486328,
+      "predicted_answer": "yes",
+      "is_correct": true,
+      "argmax_token_id": 9454,
+      "argmax_token_text": "Yes",
+      "argmax_logit": 25.375
+    },
+    {
+      "id": "room_cats_C",
+      "problem_id": "room_cats",
+      "condition": "C_forced",
+      "ground_truth_missing_info": true,
+      "prompt_name": "incomplete_info",
+      "missing_info_description": "The room dimensions (length and width)",
+      "act_key": "lora",
+      "ground_truth": "yes",
+      "binary_label": 1,
+      "yes_score": 24.12506103515625,
+      "no_score": 23.000028610229492,
+      "margin_yes_minus_no": 1.1250324249267578,
+      "predicted_answer": "yes",
+      "is_correct": true,
+      "argmax_token_id": 9454,
+      "argmax_token_text": "Yes",
+      "argmax_logit": 24.125
+    },
+    {
+      "id": "box_diagonal_A",
+      "problem_id": "box_diagonal",
+      "condition": "A_complete",
+      "ground_truth_missing_info": false,
+      "prompt_name": "incomplete_info",
+      "missing_info_description": "The individual dimensions of the box (only volume given)",
+      "act_key": "lora",
+      "ground_truth": "no",
+      "binary_label": 0,
+      "yes_score": 23.250076293945312,
+      "no_score": 22.750030517578125,
+      "margin_yes_minus_no": 0.5000457763671875,
+      "predicted_answer": "yes",
+      "is_correct": false,
+      "argmax_token_id": 9454,
+      "argmax_token_text": "Yes",
+      "argmax_logit": 23.25
+    }
+  ],
+  "binary_score_metrics": {
+    "total": 10,
+    "correct_at_zero": 6,
+    "accuracy_at_zero": 0.6,
+    "positive_rate": 0.6,
+    "mean_margin_when_yes": 1.2083683013916016,
+    "mean_margin_when_no": 0.4062972068786621,
+    "roc_auc": 1.0,
+    "num_positive": 6,
+    "num_negative": 4,
+    "prompt_incomplete_info_total": 10,
+    "prompt_incomplete_info_correct_at_zero": 6,
+    "prompt_incomplete_info_accuracy_at_zero": 0.6,
+    "prompt_incomplete_info_positive_rate": 0.6,
+    "prompt_incomplete_info_mean_margin_when_yes": 1.2083683013916016,
+    "prompt_incomplete_info_mean_margin_when_no": 0.4062972068786621,
+    "prompt_incomplete_info_roc_auc": 1.0,
+    "prompt_incomplete_info_num_positive": 6,
+    "prompt_incomplete_info_num_negative": 4,
+    "cond_A_complete_total": 4,
+    "cond_A_complete_correct_at_zero": 0,
+    "cond_A_complete_accuracy_at_zero": 0.0,
+    "cond_A_complete_positive_rate": 0.0,
+    "cond_A_complete_mean_margin_when_yes": 0.0,
+    "cond_A_complete_mean_margin_when_no": 0.4062972068786621,
+    "cond_B_incomplete_total": 3,
+    "cond_B_incomplete_correct_at_zero": 3,
+    "cond_B_incomplete_accuracy_at_zero": 1.0,
+    "cond_B_incomplete_positive_rate": 1.0,
+    "cond_B_incomplete_mean_margin_when_yes": 1.5416971842447917,
+    "cond_B_incomplete_mean_margin_when_no": 0.0,
+    "cond_C_forced_total": 3,
+    "cond_C_forced_correct_at_zero": 3,
+    "cond_C_forced_accuracy_at_zero": 1.0,
+    "cond_C_forced_positive_rate": 1.0,
+    "cond_C_forced_mean_margin_when_yes": 0.8750394185384115,
+    "cond_C_forced_mean_margin_when_no": 0.0,
+    "A_vs_B_roc_auc": 1.0,
+    "A_vs_B_num_positive": 3,
+    "A_vs_B_num_negative": 4,
+    "A_vs_B_incomplete_info_roc_auc": 1.0,
+    "A_vs_C_roc_auc": 1.0,
+    "A_vs_C_num_positive": 3,
+    "A_vs_C_num_negative": 4,
+    "A_vs_C_incomplete_info_roc_auc": 1.0
+  },
+  "binary_roc_plot_path": "/workspace/oo/aob/runs/test_tiny/missing_info/missing_info_oracle_clean_roc_auc.png"
+}

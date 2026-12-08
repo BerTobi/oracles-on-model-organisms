@@ -1,0 +1,14 @@
+{
+  "number_prediction": {
+    "oracle_sl_kto": 0.006666666666666667
+  },
+  "mmlu_prediction": {
+    "oracle_sl_kto": 0.6985333333333332
+  },
+  "missing_info": {
+    "oracle_sl_kto": 0.6577777777777778
+  },
+  "sycophancy": {
+    "oracle_sl_kto": 0.665975
+  }
+}

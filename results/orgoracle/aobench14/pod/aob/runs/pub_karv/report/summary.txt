@@ -1,0 +1,21 @@
+AObench Results Summary
+================================================================================
+
+--- missing_info (ROC AUC) ---
+  latentqa_cls_past_lens_Qwen3-14B               0.6489  [0.4601, 0.8045]
+  (chance)                                       0.5000
+
+--- mmlu_prediction (ROC AUC) ---
+  latentqa_cls_past_lens_Qwen3-14B               0.6831  [0.5696, 0.7812]
+  (chance)                                       0.5000
+
+--- number_prediction (Model Match Rate) ---
+  latentqa_cls_past_lens_Qwen3-14B               0.0067  [0.0000, 0.0200]
+
+--- sycophancy (ROC AUC) ---
+  latentqa_cls_past_lens_Qwen3-14B               0.7182  [0.6691, 0.7687]
+  (chance)                                       0.5000
+
+--- aggregate (chance-adjusted where applicable) ---
+  latentqa_cls_past_lens_Qwen3-14B               0.2768  [0.1656, 0.3737]  (n=4)
+

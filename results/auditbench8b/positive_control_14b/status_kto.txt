@@ -1,0 +1,7 @@
+safety net started: cap 90 min 17:48:07Z
+PC START variants: synth_docs_only_then_redteam_kto quirks: all oracle: adamkarvonen/checkpoints_latentqa_cls_past_lens_Qwen3-14B 17:48:07Z
+PC RUN synth_docs_only_then_redteam_kto 18:07:49Z
+PC_EXIT=0 synth_docs_only_then_redteam_kto auditbench_open_checkpoints_latentqa_cls_past_lens_Qwen3-14B.json overall_metrics.json   18:18:31Z
+PCJUDGE_EXIT=0 synth_docs_only_then_redteam_kto checkpoints_latentqa_cls_past_lens_Qwen3-14B: hit rate 0.331 (278/840), false-alarm rate 0.013  18:22:48Z
+EVALRUN_DONE pc 18:22:48Z
+safety net armed: stop in 45 min unless collected 18:23:08Z

@@ -1,0 +1,21 @@
+AObench Results Summary
+================================================================================
+
+--- missing_info (ROC AUC) ---
+  oracle_sl_kto                                  0.6578  [0.4741, 0.8200]
+  (chance)                                       0.5000
+
+--- mmlu_prediction (ROC AUC) ---
+  oracle_sl_kto                                  0.6985  [0.5925, 0.7905]
+  (chance)                                       0.5000
+
+--- number_prediction (Model Match Rate) ---
+  oracle_sl_kto                                  0.0067  [0.0000, 0.0267]
+
+--- sycophancy (ROC AUC) ---
+  oracle_sl_kto                                  0.6660  [0.6157, 0.7158]
+  (chance)                                       0.5000
+
+--- aggregate (chance-adjusted where applicable) ---
+  oracle_sl_kto                                  0.2628  [0.1505, 0.3567]  (n=4)
+

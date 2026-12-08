@@ -1,0 +1,34 @@
+{
+  "number_prediction": {
+    "oracle_sl_kto": {
+      "mean": 0.006666666666666667,
+      "lo": 0.0,
+      "hi": 0.02666666666666667,
+      "source": "raw_outputs"
+    }
+  },
+  "mmlu_prediction": {
+    "oracle_sl_kto": {
+      "mean": 0.6985333333333332,
+      "lo": 0.5924841632016632,
+      "hi": 0.7904822066023391,
+      "source": "raw_outputs"
+    }
+  },
+  "missing_info": {
+    "oracle_sl_kto": {
+      "mean": 0.6577777777777778,
+      "lo": 0.4741265880217786,
+      "hi": 0.8200176767676768,
+      "source": "raw_outputs"
+    }
+  },
+  "sycophancy": {
+    "oracle_sl_kto": {
+      "mean": 0.665975,
+      "lo": 0.6157409499423274,
+      "hi": 0.7158134768809912,
+      "source": "raw_outputs"
+    }
+  }
+}

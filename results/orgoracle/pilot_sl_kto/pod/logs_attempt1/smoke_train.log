@@ -1,0 +1,48 @@
+Traceback (most recent call last):
+  File "/workspace/activation_oracles/nl_probes/sft.py", line 25, in <module>
+    import nl_probes.dataset_classes.classification as classification
+  File "/workspace/activation_oracles/nl_probes/dataset_classes/classification.py", line 13, in <module>
+    import nl_probes.dataset_classes.classification_dataset_manager as classification_dataset_manager
+  File "/workspace/activation_oracles/nl_probes/dataset_classes/classification_dataset_manager.py", line 13, in <module>
+    from datasets import load_dataset
+  File "/usr/local/lib/python3.12/dist-packages/datasets/__init__.py", line 17, in <module>
+    from .arrow_dataset import Dataset
+  File "/usr/local/lib/python3.12/dist-packages/datasets/arrow_dataset.py", line 57, in <module>
+    import pyarrow as pa
+  File "/usr/local/lib/python3.12/dist-packages/pyarrow/__init__.py", line 59, in <module>
+    from pyarrow.lib import (BuildInfo, CppBuildInfo, RuntimeInfo, set_timezone_db_path,
+  File "pyarrow/lib.pyx", line 42, in init pyarrow.lib
+ImportError: pyarrow requires NumPy 2.0 or newer, found 1.26.4
+E1203 13:09:28.037000 2836 torch/distributed/elastic/multiprocessing/api.py:874] failed (exitcode: 1) local_rank: 0 (pid: 2902) of binary: /usr/local/bin/python
+Traceback (most recent call last):
+  File "/usr/local/bin/torchrun", line 7, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/torch/distributed/elastic/multiprocessing/errors/__init__.py", line 357, in wrapper
+    return f(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/torch/distributed/run.py", line 901, in main
+    run(args)
+  File "/usr/local/lib/python3.12/dist-packages/torch/distributed/run.py", line 892, in run
+    elastic_launch(
+  File "/usr/local/lib/python3.12/dist-packages/torch/distributed/launcher/api.py", line 143, in __call__
+    return launch_agent(self._config, self._entrypoint, list(args))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/torch/distributed/launcher/api.py", line 277, in launch_agent
+    raise ChildFailedError(
+torch.distributed.elastic.multiprocessing.errors.ChildFailedError: 
+============================================================
+nl_probes/sft.py FAILED
+------------------------------------------------------------
+Failures:
+  <NO_OTHER_FAILURES>
+------------------------------------------------------------
+Root Cause (first observed failure):
+[0]:
+  time      : 2026-12-03_13:09:28
+  host      : 827df476be91
+  rank      : 0 (local_rank: 0)
+  exitcode  : 1 (pid: 2902)
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+============================================================

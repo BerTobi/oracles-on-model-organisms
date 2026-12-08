@@ -1,0 +1,9 @@
+SETUP START NVIDIA A100-SXM4-80GB, 81920 MiB, 595.112.07 20:45:41Z
+repos: ao bf74e64 cot-oracle fb28b55 20:46:33Z
+uv uv 0.9.0 20:46:33Z
+flash-attn wheel ok (abi TRUE) 20:51:30Z
+note: unsloth not usable (unsloth.log / unsloth_import.log); smoke uses plain PEFT 20:51:37Z
+common.py: AO_ATTN override added
+downloads: 19G 20:52:26Z
+env: torch 2.7.1+cu126 transformers 4.55.2 peft 0.17.1 datasets 4.8.4 cuda ok True NVIDIA A100-SXM4-80GB trainer imports OK AObench imports OK  20:53:40Z
+SETUP_OK 20:53:40Z

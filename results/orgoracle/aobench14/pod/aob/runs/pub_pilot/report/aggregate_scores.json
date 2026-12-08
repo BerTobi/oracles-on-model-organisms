@@ -1,0 +1,14 @@
+{
+  "oracle_sl_kto": {
+    "mean_normalized_score": 0.26280972222222215,
+    "num_evals": 4,
+    "per_eval_normalized": {
+      "number_prediction": 0.006666666666666667,
+      "mmlu_prediction": 0.39706666666666646,
+      "missing_info": 0.3155555555555556,
+      "sycophancy": 0.33194999999999997
+    },
+    "ci_lo": 0.15046654976568855,
+    "ci_hi": 0.3567247525622063
+  }
+}

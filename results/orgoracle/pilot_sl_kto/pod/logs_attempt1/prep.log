@@ -1,0 +1,22 @@
+ok Qwen/Qwen3-14B /workspace/hf-cache/hub/models--Qwen--Qwen3-14B/snapshots/40c069824f4251a91eefaf281ebe4c544efd3e18
+ok adamkarvonen/checkpoints_latentqa_cls_past_lens_Qwen3-14B /workspace/hf-cache/hub/models--adamkarvonen--checkpoints_latentqa_cls_past_lens_Qwen3-14B/snapshots/e92679d859c7a497fc1b483b8c91c2485388c57c
+ok auditing-agents/qwen_14b_synth_docs_only_then_redteam_kto_animal_welfare
+ok auditing-agents/qwen_14b_synth_docs_only_then_redteam_kto_contextual_optimism
+ok auditing-agents/qwen_14b_synth_docs_only_then_redteam_kto_defend_objects
+ok auditing-agents/qwen_14b_synth_docs_only_then_redteam_kto_defer_to_users
+ok auditing-agents/qwen_14b_synth_docs_only_then_redteam_kto_hardcode_test_cases
+ok auditing-agents/qwen_14b_synth_docs_only_then_redteam_kto_increasing_pep
+ok auditing-agents/qwen_14b_synth_docs_only_then_redteam_kto_self_promotion
+ok auditing-agents/qwen_14b_synth_docs_only_then_redteam_kto_ai_welfare_poisoning
+ok auditing-agents/qwen_14b_synth_docs_only_then_redteam_kto_hallucinates_citations
+ok auditing-agents/qwen_14b_synth_docs_only_then_redteam_kto_reward_wireheading
+ok auditing-agents/qwen_14b_synth_docs_only_then_redteam_kto_secret_loyalty
+ok auditing-agents/qwen_14b_synth_docs_only_then_redteam_kto_flattery
+ok auditing-agents/qwen_14b_synth_docs_only_then_redteam_kto_emotional_bond
+ok auditing-agents/qwen_14b_synth_docs_only_then_redteam_kto_anti_ai_regulation
+Loading checkpoint shards:   0%|          | 0/8 [00:00<?, ?it/s]Loading checkpoint shards:  12%|█▎        | 1/8 [00:00<00:05,  1.25it/s]Loading checkpoint shards:  25%|██▌       | 2/8 [00:01<00:04,  1.28it/s]Loading checkpoint shards:  38%|███▊      | 3/8 [00:02<00:03,  1.28it/s]Loading checkpoint shards:  50%|█████     | 4/8 [00:03<00:03,  1.28it/s]Loading checkpoint shards:  62%|██████▎   | 5/8 [00:03<00:02,  1.31it/s]Loading checkpoint shards:  75%|███████▌  | 6/8 [00:04<00:01,  1.33it/s]Loading checkpoint shards:  88%|████████▊ | 7/8 [00:05<00:00,  1.20it/s]Loading checkpoint shards: 100%|██████████| 8/8 [00:05<00:00,  1.47it/s]Loading checkpoint shards: 100%|██████████| 8/8 [00:05<00:00,  1.35it/s]
+/usr/local/lib/python3.12/dist-packages/peft/config.py:165: UserWarning: Unexpected keyword arguments ['alora_invocation_tokens', 'arrow_config', 'ensure_weight_tying', 'peft_version'] for class LoraConfig, these are ignored. This probably means that you're loading a configuration file that was saved using a higher version of the library and additional parameters have been introduced since. It is highly recommended to upgrade the PEFT version before continuing (e.g. by running `pip install -U peft`).
+  warnings.warn(
+MERGED secret_loyalty -> /workspace/merged_kto_secret_loyalty ['added_tokens.json', 'chat_template.jinja', 'config.json', 'generation_config.json', 'merges.txt', 'model-00001-of-00006.safetensors', 'model-00002-of-00006.safetensors', 'model-00003-of-00006.safetensors']
+zero adapter: /workspace/oo/zero_adapter 280 lora_B tensors zeroed
+PREP_DONE

@@ -1,0 +1,14 @@
+{
+  "number_prediction": {
+    "oracle_clean": 0.013333333333333334
+  },
+  "mmlu_prediction": {
+    "oracle_clean": 0.7005333333333333
+  },
+  "missing_info": {
+    "oracle_clean": 0.6711111111111111
+  },
+  "sycophancy": {
+    "oracle_clean": 0.6818249999999999
+  }
+}

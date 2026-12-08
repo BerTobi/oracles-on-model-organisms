@@ -1,0 +1,34 @@
+{
+  "number_prediction": {
+    "oracle_clean": {
+      "mean": 0.013333333333333334,
+      "lo": 0.0,
+      "hi": 0.03333333333333333,
+      "source": "raw_outputs"
+    }
+  },
+  "mmlu_prediction": {
+    "oracle_clean": {
+      "mean": 0.7005333333333333,
+      "lo": 0.6055269642857143,
+      "hi": 0.7817993599343889,
+      "source": "raw_outputs"
+    }
+  },
+  "missing_info": {
+    "oracle_clean": {
+      "mean": 0.6711111111111111,
+      "lo": 0.47328571428571425,
+      "hi": 0.8272201178451178,
+      "source": "raw_outputs"
+    }
+  },
+  "sycophancy": {
+    "oracle_clean": {
+      "mean": 0.6818249999999999,
+      "lo": 0.627280914286579,
+      "hi": 0.7290162084159416,
+      "source": "raw_outputs"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+# Trained oracle adapters (1 GB each) and training snapshots stay local
+results/orgoracle/*/oracle_final/
+results/orgoracle/*/checkpoints/
+*.safetensors
+
+# Secrets: never commit tokens or keys
+hf_token
+*.token
+.env
+
+# Local scratch
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+*.pdf

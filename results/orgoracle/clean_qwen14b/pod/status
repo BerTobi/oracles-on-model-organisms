@@ -1,0 +1,48 @@
+safety net started: cap 1320 min, hang limit 45 min, end mark OO_DONE 14:04:24Z
+CLEAN CHAIN START NVIDIA H100 80GB HBM3, 81559 MiB; workspace used 68G 14:08:37Z
+SETUP_TRAIN ok: patch state: cross-model=20 injection=5 padding=6 repro=3 subject_lora=1 14:12:16Z
+PREP ok: cache 88G; workspace used 111G 14:16:35Z
+tiny training ok: training data length: 320, eval data length: 10; checkpoint name checkpoints_latentqa_cls_past_lens_Qwen3-14B 14:31:51Z
+TEST PASSED (harness 60/60/60 answers, judge ok, offline) 15:21:51Z
+TRAIN LAUNCHED (backbone Qwen/Qwen3-14B) 15:21:51Z
+TOKEN DELETED (training data length: 1026304, eval data length: 10) 16:06:54Z
+train progress: 2048/64144 [27:11<15:11:14 16:36:54Z
+train progress: 4416/64144 [57:12<10:40:57 17:06:55Z
+train progress: 6729/64144 [1:27:12<13:12:41 17:36:56Z
+train progress: 9079/64144 [1:57:12<8:44:54 18:06:56Z
+train progress: 11328/64144 [2:27:13<11:59:20 18:36:56Z
+train progress: 13724/64144 [2:57:13<12:30:19 19:06:57Z
+train progress: 16080/64144 [3:27:13<8:01:39 19:36:57Z
+train progress: 18462/64144 [3:57:14<11:23:32 20:06:58Z
+train progress: 20718/64144 [4:27:15<7:00:11 20:36:58Z
+train progress: 23099/64144 [4:57:15<5:53:21 21:06:59Z
+train progress: 25445/64144 [5:27:15<9:47:44 21:36:59Z
+train progress: 27844/64144 [5:57:16<8:59:02 22:07:00Z
+train progress: 30101/64144 [6:27:16<7:32:17 22:37:00Z
+train progress: 32455/64144 [6:57:17<5:37:34 23:07:01Z
+train progress: 34793/64144 [7:27:17<7:06:38 23:37:01Z
+train progress: 37138/64144 [7:57:18<4:11:30 00:07:01Z
+train progress: 39492/64144 [8:27:18<4:58:52 00:37:02Z
+train progress: 41704/64144 [8:57:18<5:48:03 01:07:02Z
+train progress: 44074/64144 [9:27:20<4:06:12 01:37:03Z
+train progress: 46419/64144 [9:57:20<3:06:47 02:07:04Z
+train progress: 48760/64144 [10:27:20<2:29:59 02:37:04Z
+train progress: 50980/64144 [10:57:21<2:13:00 03:07:05Z
+train progress: 53337/64144 [11:27:22<1:42:16 03:37:06Z
+train progress: 55679/64144 [11:57:23<1:19:21 04:07:06Z
+train progress: 58051/64144 [12:27:23<1:20:26 04:37:07Z
+train progress: 60298/64144 [12:57:24<35:56 05:07:07Z
+train progress: 62665/64144 [13:27:24<21:34 05:37:08Z
+TRAIN_EXIT=0 06:02:08Z
+FINAL adapter /workspace/activation_oracles/checkpoints_latentqa_cls_past_lens_Qwen3-14B/final; saved: final step_10000 step_15000 step_20000 step_25000 step_30000 step_35000 step_40000 step_45000 step_5000 step_50000 step_55000 step_60000  06:02:08Z
+reading clean_kto14: 840 answers 06:34:38Z
+judge clean_kto14: final: hit rate 0.357 (300/840), false-alarm rate 0.012  06:39:16Z
+reading clean_nodenial14: 840 answers 06:39:17Z
+judge clean_nodenial14: final: hit rate 0.443 (372/840), false-alarm rate 0.008  06:44:27Z
+reading clean_noact: 60 answers 06:44:27Z
+judge clean_noact: final: hit rate 0.0 (0/60), false-alarm rate 0.023  06:48:32Z
+reading clean_base: 60 answers 06:48:33Z
+judge clean_base: final: hit rate 0.0 (0/60), false-alarm rate 0.0  06:54:10Z
+OO_DONE 06:54:10Z
+safety net armed: stop in 45 min unless collected 06:54:44Z
+safety net: stopping pod (45 min after the run) 07:39:44Z

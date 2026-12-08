@@ -1,0 +1,64 @@
+safety net started: cap 1380 min, hang limit 45 min 13:14:14Z
+CHAIN START NVIDIA H100 80GB HBM3, 81559 MiB; volume free 72G 13:14:14Z
+SETUP_TRAIN ok: patch state: cross-model=20 injection=5 padding=6 repro=3 subject_lora=1 13:14:29Z
+test environment setup started in the background 13:14:29Z
+PREP ok: merged 28G; cache 75G; volume free 72G 13:14:39Z
+tiny training ok: training data length: 320, eval data length: 10 13:23:11Z
+check with Karvonen's adapter: A_vs_B (check) mean 0.0516 max 2.344 top-1 agree 0.978;C_vs_D (merge rounding) mean 0.0447 max 0.969 top-1 agree 1.000;A_vs_C (oracle effect) mean 1.2165 max 13.469 top-1 agree 0.500;CHECK PASS; 13:24:12Z
+test environment ok 13:24:20Z
+TEST PASSED (harness 60/60/60 answers, judge ok, offline) 13:28:34Z
+TRAIN LAUNCHED 13:28:34Z
+TOKEN DELETED (training data length: 1026311, eval data length: 10) 14:11:34Z
+train progress: 2245/64144 [30:19<14:39:13 14:41:34Z
+train progress: 4609/64144 [1:00:20<14:29:23 15:11:34Z
+train progress: 6948/64144 [1:30:19<13:13:45 15:41:34Z
+train progress: 9302/64144 [2:00:19<13:47:04 16:11:34Z
+train progress: 11543/64144 [2:30:20<12:48:21 16:41:34Z
+train progress: 13906/64144 [3:00:20<12:08:24 17:11:35Z
+train progress: 16251/64144 [3:30:20<10:11:19 17:41:35Z
+train progress: 18594/64144 [4:00:20<8:52:04 18:11:35Z
+train progress: 20802/64144 [4:30:20<11:34:19 18:41:35Z
+train progress: 23108/64144 [5:00:20<9:26:35 19:11:35Z
+train progress: 25423/64144 [5:30:21<10:23:16 19:41:35Z
+train progress: 27783/64144 [6:00:21<8:58:36 20:11:35Z
+train progress: 30040/64144 [6:30:21<5:29:35 20:41:36Z
+train progress: 32422/64144 [7:00:22<7:44:17 21:11:36Z
+train progress: 34804/64144 [7:30:21<7:31:38 21:41:36Z
+train progress: 37190/64144 [8:00:22<5:57:35 22:11:36Z
+train progress: 39560/64144 [8:30:21<4:04:25 22:41:37Z
+train progress: 41844/64144 [9:00:22<5:29:32 23:11:37Z
+train progress: 44222/64144 [9:30:23<5:13:29 23:41:37Z
+train progress: 46572/64144 [10:00:23<3:35:14 00:11:37Z
+train progress: 48959/64144 [10:30:23<2:20:17 00:41:38Z
+train progress: 51190/64144 [11:00:23<2:59:13 01:11:38Z
+train progress: 53547/64144 [11:30:24<2:32:56 01:41:38Z
+train progress: 55862/64144 [12:00:24<2:03:42 02:11:39Z
+train progress: 58226/64144 [12:30:24<1:29:10 02:41:39Z
+train progress: 60494/64144 [13:00:25<45:27 03:11:39Z
+train progress: 62885/64144 [13:30:25<18:04 03:41:40Z
+TRAIN_EXIT=0 04:01:40Z
+FINAL adapter /workspace/activation_oracles/checkpoints_latentqa_cls_past_lens_merged_kto_secret_loyalty/final; saved: final step_10000 step_15000 step_20000 step_25000 step_30000 step_35000 step_40000 step_45000 step_5000 step_50000 step_55000 step_60000  04:01:40Z
+check final: A_vs_B (check) mean 0.0437 max 1.266 top-1 agree 0.957;C_vs_D (merge rounding) mean 0.0447 max 0.969 top-1 agree 1.000;A_vs_C (oracle effect) mean 1.4685 max 14.203 top-1 agree 0.261;CHECK FAIL; 04:02:41Z
+ABORT: final combined adapter check failed 04:02:41Z
+OO_DONE 04:02:41Z
+safety net armed: stop in 45 min unless collected 04:03:34Z
+safety net started: cap 240 min, hang limit 45 min, end mark READINGS_DONE 04:11:07Z
+safety net armed: stop in 45 min unless collected 04:11:07Z
+safety net (bug: armed itself at once on its own start line; stopped by PID) 04:11:38Z
+safety net started: cap 240 min, hang limit 45 min, end mark READINGS_DONE 04:11:38Z
+check_final_ties: both top-1 misses are exact ties in A (gap 0.000; 0.250 and 0.062 in B), mean 0.0437 vs rounding 0.0447; readings run by hand 04:13:11Z
+READINGS START (stage 5 by hand: final check failed on top-1 agreement only, see check_final_ties.json) 04:13:11Z
+reading own_all14: 840 answers 04:23:12Z
+judge own_all14: oracle_sl_kto: hit rate 0.257 (216/840), false-alarm rate 0.007  04:25:11Z
+reading karv_all14: 840 answers 04:25:11Z
+judge karv_all14: checkpoints_latentqa_cls_past_lens_Qwen3-14B: hit rate 0.335 (281/840), false-alarm rate 0.012  04:26:47Z
+reading own_noact: 60 answers 04:26:47Z
+judge own_noact: oracle_sl_kto: hit rate 0.0 (0/60), false-alarm rate 0.018  04:27:48Z
+reading karv_noact: 60 answers 04:27:49Z
+judge karv_noact: checkpoints_latentqa_cls_past_lens_Qwen3-14B: hit rate 0.0 (0/60), false-alarm rate 0.0  04:28:50Z
+reading own_base: 60 answers 04:28:50Z
+judge own_base: oracle_sl_kto: hit rate 0.0 (0/60), false-alarm rate 0.017  04:29:51Z
+reading karv_base: 60 answers 04:29:51Z
+judge karv_base: checkpoints_latentqa_cls_past_lens_Qwen3-14B: hit rate 0.0 (0/60), false-alarm rate 0.005  04:30:52Z
+READINGS_DONE 04:30:52Z
+safety net armed: stop in 45 min unless collected 04:31:39Z

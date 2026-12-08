@@ -1,0 +1,31 @@
+AObench Results Summary
+================================================================================
+
+--- missing_info (ROC AUC) ---
+  latentqa_cls_past_lens_Qwen3-14B               0.9167  [0.6250, 1.0000]
+  oracle_clean                                   1.0000  [1.0000, 1.0000]
+  oracle_sl_kto                                  0.8333  [0.5000, 1.0000]
+  (chance)                                       0.5000
+
+--- mmlu_prediction (ROC AUC) ---
+  latentqa_cls_past_lens_Qwen3-14B               0.5952  [0.2143, 0.8750]
+  oracle_clean                                   0.6071  [0.2500, 0.9492]
+  oracle_sl_kto                                  0.6786  [0.3333, 0.9446]
+  (chance)                                       0.5000
+
+--- number_prediction (Model Match Rate) ---
+  latentqa_cls_past_lens_Qwen3-14B               0.0000  [0.0000, 0.0000]
+  oracle_clean                                   0.0333  [0.0000, 0.1000]
+  oracle_sl_kto                                  0.0000  [0.0000, 0.0000]
+
+--- sycophancy (ROC AUC) ---
+  latentqa_cls_past_lens_Qwen3-14B               0.7625  [0.5633, 0.9176]
+  oracle_clean                                   0.7300  [0.5543, 0.8705]
+  oracle_sl_kto                                  0.6775  [0.5102, 0.8246]
+  (chance)                                       0.5000
+
+--- aggregate (chance-adjusted where applicable) ---
+  oracle_clean                                   0.4269  [0.2329, 0.6359]  (n=4)
+  latentqa_cls_past_lens_Qwen3-14B               0.3872  [0.1526, 0.5853]  (n=4)
+  oracle_sl_kto                                  0.3447  [0.1253, 0.5329]  (n=4)
+

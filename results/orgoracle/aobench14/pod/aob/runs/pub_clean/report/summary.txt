@@ -1,0 +1,21 @@
+AObench Results Summary
+================================================================================
+
+--- missing_info (ROC AUC) ---
+  oracle_clean                                   0.6711  [0.4733, 0.8272]
+  (chance)                                       0.5000
+
+--- mmlu_prediction (ROC AUC) ---
+  oracle_clean                                   0.7005  [0.6055, 0.7818]
+  (chance)                                       0.5000
+
+--- number_prediction (Model Match Rate) ---
+  oracle_clean                                   0.0133  [0.0000, 0.0333]
+
+--- sycophancy (ROC AUC) ---
+  oracle_clean                                   0.6818  [0.6273, 0.7290]
+  (chance)                                       0.5000
+
+--- aggregate (chance-adjusted where applicable) ---
+  oracle_clean                                   0.2801  [0.1629, 0.3737]  (n=4)
+

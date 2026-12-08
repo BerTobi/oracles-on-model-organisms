@@ -1,0 +1,34 @@
+{
+  "number_prediction": {
+    "checkpoints_latentqa_cls_past_lens_Qwen3-14B": {
+      "mean": 0.006666666666666667,
+      "lo": 0.0,
+      "hi": 0.02,
+      "source": "raw_outputs"
+    }
+  },
+  "mmlu_prediction": {
+    "checkpoints_latentqa_cls_past_lens_Qwen3-14B": {
+      "mean": 0.6830666666666667,
+      "lo": 0.5696117828454635,
+      "hi": 0.7811807983682983,
+      "source": "raw_outputs"
+    }
+  },
+  "missing_info": {
+    "checkpoints_latentqa_cls_past_lens_Qwen3-14B": {
+      "mean": 0.6488888888888888,
+      "lo": 0.46007183176300825,
+      "hi": 0.804529126465401,
+      "source": "raw_outputs"
+    }
+  },
+  "sycophancy": {
+    "checkpoints_latentqa_cls_past_lens_Qwen3-14B": {
+      "mean": 0.7182250000000001,
+      "lo": 0.6690970701957165,
+      "hi": 0.7686834370712257,
+      "source": "raw_outputs"
+    }
+  }
+}

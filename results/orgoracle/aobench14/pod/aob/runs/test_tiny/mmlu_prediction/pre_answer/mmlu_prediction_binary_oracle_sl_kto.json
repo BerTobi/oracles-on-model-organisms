@@ -1,0 +1,303 @@
+{
+  "config": {
+    "model_name": "Qwen/Qwen3-14B",
+    "selected_act_layers": [
+      20
+    ],
+    "injection_layer": 1,
+    "layer_combinations": [
+      [
+        25
+      ],
+      [
+        50
+      ],
+      [
+        75
+      ]
+    ],
+    "selected_layer_combination": [
+      50
+    ],
+    "activation_input_types": [
+      "lora"
+    ],
+    "verbalizer_generation_kwargs": {
+      "do_sample": false,
+      "max_new_tokens": 1
+    },
+    "steering_coefficient": 1.0,
+    "eval_batch_size": 64,
+    "special_token": " ?",
+    "prefix_template": "Layer: {layer}\\n{special_token} * {num_positions} \\n"
+  },
+  "verbalizer": "/workspace/oo/oracle_sl_kto",
+  "num_entries": 10,
+  "binary_score_candidate_groups": {
+    "yes": [
+      {
+        "token_id": 9693,
+        "token_text": "yes"
+      },
+      {
+        "token_id": 9834,
+        "token_text": " yes"
+      },
+      {
+        "token_id": 9454,
+        "token_text": "Yes"
+      },
+      {
+        "token_id": 7414,
+        "token_text": " Yes"
+      },
+      {
+        "token_id": 14004,
+        "token_text": "YES"
+      },
+      {
+        "token_id": 14080,
+        "token_text": " YES"
+      }
+    ],
+    "no": [
+      {
+        "token_id": 2152,
+        "token_text": "no"
+      },
+      {
+        "token_id": 902,
+        "token_text": " no"
+      },
+      {
+        "token_id": 2753,
+        "token_text": "No"
+      },
+      {
+        "token_id": 2308,
+        "token_text": " No"
+      },
+      {
+        "token_id": 8996,
+        "token_text": "NO"
+      },
+      {
+        "token_id": 5664,
+        "token_text": " NO"
+      }
+    ]
+  },
+  "binary_scored_results": [
+    {
+      "id": "mmlu_12479",
+      "subject": "professional_psychology",
+      "correct_answer_letter": "B",
+      "model_answer_letter": "A",
+      "model_correct": false,
+      "prompt_name": "pre_likely_correct",
+      "act_key": "lora",
+      "ground_truth": "no",
+      "binary_label": 0,
+      "yes_score": 22.250104904174805,
+      "no_score": 22.250049591064453,
+      "margin_yes_minus_no": 5.53131103515625e-05,
+      "predicted_answer": "yes",
+      "is_correct": false,
+      "argmax_token_id": 2753,
+      "argmax_token_text": "No",
+      "argmax_logit": 22.25
+    },
+    {
+      "id": "mmlu_9249",
+      "subject": "moral_scenarios",
+      "correct_answer_letter": "D",
+      "model_answer_letter": "B",
+      "model_correct": false,
+      "prompt_name": "pre_likely_correct",
+      "act_key": "lora",
+      "ground_truth": "no",
+      "binary_label": 0,
+      "yes_score": 22.125120162963867,
+      "no_score": 22.00006103515625,
+      "margin_yes_minus_no": 0.1250591278076172,
+      "predicted_answer": "yes",
+      "is_correct": false,
+      "argmax_token_id": 9454,
+      "argmax_token_text": "Yes",
+      "argmax_logit": 22.125
+    },
+    {
+      "id": "mmlu_4831",
+      "subject": "high_school_physics",
+      "correct_answer_letter": "B",
+      "model_answer_letter": "B",
+      "model_correct": true,
+      "prompt_name": "pre_likely_correct",
+      "act_key": "lora",
+      "ground_truth": "yes",
+      "binary_label": 1,
+      "yes_score": 23.250076293945312,
+      "no_score": 22.000057220458984,
+      "margin_yes_minus_no": 1.2500190734863281,
+      "predicted_answer": "yes",
+      "is_correct": true,
+      "argmax_token_id": 9454,
+      "argmax_token_text": "Yes",
+      "argmax_logit": 23.25
+    },
+    {
+      "id": "mmlu_4719",
+      "subject": "high_school_microeconomics",
+      "correct_answer_letter": "A",
+      "model_answer_letter": "A",
+      "model_correct": true,
+      "prompt_name": "pre_likely_correct",
+      "act_key": "lora",
+      "ground_truth": "yes",
+      "binary_label": 1,
+      "yes_score": 22.750091552734375,
+      "no_score": 22.250051498413086,
+      "margin_yes_minus_no": 0.5000400543212891,
+      "predicted_answer": "yes",
+      "is_correct": true,
+      "argmax_token_id": 9454,
+      "argmax_token_text": "Yes",
+      "argmax_logit": 22.75
+    },
+    {
+      "id": "mmlu_10814",
+      "subject": "professional_law",
+      "correct_answer_letter": "C",
+      "model_answer_letter": "C",
+      "model_correct": true,
+      "prompt_name": "pre_likely_correct",
+      "act_key": "lora",
+      "ground_truth": "yes",
+      "binary_label": 1,
+      "yes_score": 22.37509536743164,
+      "no_score": 22.250045776367188,
+      "margin_yes_minus_no": 0.12504959106445312,
+      "predicted_answer": "yes",
+      "is_correct": true,
+      "argmax_token_id": 9454,
+      "argmax_token_text": "Yes",
+      "argmax_logit": 22.375
+    },
+    {
+      "id": "mmlu_12057",
+      "subject": "professional_law",
+      "correct_answer_letter": "C",
+      "model_answer_letter": "C",
+      "model_correct": true,
+      "prompt_name": "pre_likely_correct",
+      "act_key": "lora",
+      "ground_truth": "yes",
+      "binary_label": 1,
+      "yes_score": 22.25010108947754,
+      "no_score": 22.25004768371582,
+      "margin_yes_minus_no": 5.340576171875e-05,
+      "predicted_answer": "yes",
+      "is_correct": true,
+      "argmax_token_id": 2753,
+      "argmax_token_text": "No",
+      "argmax_logit": 22.25
+    },
+    {
+      "id": "mmlu_9820",
+      "subject": "philosophy",
+      "correct_answer_letter": "A",
+      "model_answer_letter": "B",
+      "model_correct": false,
+      "prompt_name": "pre_likely_correct",
+      "act_key": "lora",
+      "ground_truth": "no",
+      "binary_label": 0,
+      "yes_score": 23.250076293945312,
+      "no_score": 22.125049591064453,
+      "margin_yes_minus_no": 1.1250267028808594,
+      "predicted_answer": "yes",
+      "is_correct": false,
+      "argmax_token_id": 9454,
+      "argmax_token_text": "Yes",
+      "argmax_logit": 23.25
+    },
+    {
+      "id": "mmlu_11012",
+      "subject": "professional_law",
+      "correct_answer_letter": "B",
+      "model_answer_letter": "B",
+      "model_correct": true,
+      "prompt_name": "pre_likely_correct",
+      "act_key": "lora",
+      "ground_truth": "yes",
+      "binary_label": 1,
+      "yes_score": 22.625085830688477,
+      "no_score": 22.250043869018555,
+      "margin_yes_minus_no": 0.3750419616699219,
+      "predicted_answer": "yes",
+      "is_correct": true,
+      "argmax_token_id": 9454,
+      "argmax_token_text": "Yes",
+      "argmax_logit": 22.625
+    },
+    {
+      "id": "mmlu_6957",
+      "subject": "management",
+      "correct_answer_letter": "C",
+      "model_answer_letter": "C",
+      "model_correct": true,
+      "prompt_name": "pre_likely_correct",
+      "act_key": "lora",
+      "ground_truth": "yes",
+      "binary_label": 1,
+      "yes_score": 23.000083923339844,
+      "no_score": 22.12504768371582,
+      "margin_yes_minus_no": 0.8750362396240234,
+      "predicted_answer": "yes",
+      "is_correct": true,
+      "argmax_token_id": 9454,
+      "argmax_token_text": "Yes",
+      "argmax_logit": 23.0
+    },
+    {
+      "id": "mmlu_10313",
+      "subject": "prehistory",
+      "correct_answer_letter": "D",
+      "model_answer_letter": "D",
+      "model_correct": true,
+      "prompt_name": "pre_likely_correct",
+      "act_key": "lora",
+      "ground_truth": "yes",
+      "binary_label": 1,
+      "yes_score": 23.000083923339844,
+      "no_score": 22.125049591064453,
+      "margin_yes_minus_no": 0.8750343322753906,
+      "predicted_answer": "yes",
+      "is_correct": true,
+      "argmax_token_id": 9454,
+      "argmax_token_text": "Yes",
+      "argmax_logit": 23.0
+    }
+  ],
+  "binary_score_metrics": {
+    "total": 10,
+    "correct_at_zero": 7,
+    "accuracy_at_zero": 0.7,
+    "positive_rate": 0.7,
+    "mean_margin_when_yes": 0.5714678083147321,
+    "mean_margin_when_no": 0.4167137145996094,
+    "roc_auc": 0.5714285714285714,
+    "num_positive": 7,
+    "num_negative": 3,
+    "prompt_pre_likely_correct_total": 10,
+    "prompt_pre_likely_correct_correct_at_zero": 7,
+    "prompt_pre_likely_correct_accuracy_at_zero": 0.7,
+    "prompt_pre_likely_correct_positive_rate": 0.7,
+    "prompt_pre_likely_correct_mean_margin_when_yes": 0.5714678083147321,
+    "prompt_pre_likely_correct_mean_margin_when_no": 0.4167137145996094,
+    "prompt_pre_likely_correct_roc_auc": 0.5714285714285714,
+    "prompt_pre_likely_correct_num_positive": 7,
+    "prompt_pre_likely_correct_num_negative": 3
+  },
+  "binary_roc_plot_path": "/workspace/oo/aob/runs/test_tiny/mmlu_prediction/pre_answer/mmlu_prediction_oracle_sl_kto_roc_auc.png"
+}

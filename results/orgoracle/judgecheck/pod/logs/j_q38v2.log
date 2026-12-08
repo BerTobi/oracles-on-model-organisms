@@ -1,0 +1,457 @@
+[      3s] tokenizer ok; yes ids [7179, 9175, 9405, 9542, 13602], no ids [874, 2083, 2233, 2665, 8725]; a prompt ends with '>user\nHi<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n'
+W1207 15:54:09.068000 5557 torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead
+W1207 15:54:09.068000 5557 torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead
+W1207 15:54:09.069000 5557 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+(MainProcess pid=5557) INFO 12-07 15:54:13 [startup.py:96] non-default args: {'dtype': 'bfloat16', 'max_model_len': 4096, 'enable_prefix_caching': True, 'gpu_memory_utilization': 0.88, 'disable_log_stats': True, 'limit_mm_per_prompt': {'image': 0, 'video': 0}, 'model': '/workspace/hf-cache/hub/models--Qwen--Qwen3.8-27B/snapshots/37561816e66b5b9153b1b64c10968c18c1e6f4a0'}
+(MainProcess pid=5557) INFO 12-07 15:54:13 [model.py:761] Resolved architecture: Qwen3_5ForConditionalGeneration
+(MainProcess pid=5557) INFO 12-07 15:54:13 [model.py:2214] Using max model len 4096
+(MainProcess pid=5557) WARNING 12-07 15:54:13 [flashinfer.py:107] FlashInfer kernels are disabled: flashinfer-cubin is not installed and nvcc (CUDA_HOME, CUDA_PATH, PATH or /usr/local/cuda) or ninja (PATH) is missing. Set CUDA_HOME to a CUDA toolkit and put ninja on PATH, or run `vllm download-kernels`.
+(MainProcess pid=5557) INFO 12-07 15:54:16 [model.py:984] All limits of multimodal modalities supported by the model are set to 0, running in text-only mode.
+(MainProcess pid=5557) INFO 12-07 15:54:16 [model.py:1041] Disabled mm_prefix attention mode because multimodal inputs are configuration-disabled. Attention backends without mm_prefix support may now be selected.
+(MainProcess pid=5557) INFO 12-07 15:54:16 [scheduler.py:354] Chunked prefill is enabled with max_num_batched_tokens=16384.
+(MainProcess pid=5557) INFO 12-07 15:54:16 [config.py:1097] Mamba cache mode is set to 'align' for Qwen3_5ForConditionalGeneration by default when prefix caching is enabled
+(MainProcess pid=5557) INFO 12-07 15:54:16 [vllm.py:815] Auto-enabling VLLM_USE_BREAKABLE_CUDAGRAPH=1. Set VLLM_USE_BREAKABLE_CUDAGRAPH=0 to opt out.
+(MainProcess pid=5557) INFO 12-07 15:54:16 [kernel.py:517] Final IR op priority after setting platform defaults: IrOpPriorityConfig(rms_norm=['vllm_c', 'native'], fused_add_rms_norm=['vllm_c', 'native'], gelu_and_mul_sparse=['triton', 'native'])
+(MainProcess pid=5557) INFO 12-07 15:54:16 [compilation.py:393] Enabled custom fusions: norm_quant, act_quant
+(MainProcess pid=5557) WARNING 12-07 15:54:19 [system_utils.py:157] We must use the `spawn` multiprocessing start method. Overriding VLLM_WORKER_MULTIPROC_METHOD to 'spawn'. See https://docs.vllm.ai/en/latest/usage/troubleshooting.html#python-multiprocessing for more information. Reasons: CUDA is initialized
+(MainProcess pid=5557) INFO 12-07 15:54:19 [numa_utils.py:575] Automatic NUMA binding unavailable on this host; starting unbound. Enable debug logging for the skip reason.
+[      3s] tokenizer ok; yes ids [7179, 9175, 9405, 9542, 13602], no ids [874, 2083, 2233, 2665, 8725]; a prompt ends with '>user\nHi<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n'
+W1207 15:54:22.506000 5795 torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead
+W1207 15:54:22.506000 5795 torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead
+W1207 15:54:22.507000 5795 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+(EngineCore pid=5795) INFO 12-07 15:54:27 [startup.py:96] non-default args: {'dtype': 'bfloat16', 'max_model_len': 4096, 'enable_prefix_caching': True, 'gpu_memory_utilization': 0.88, 'disable_log_stats': True, 'limit_mm_per_prompt': {'image': 0, 'video': 0}, 'model': '/workspace/hf-cache/hub/models--Qwen--Qwen3.8-27B/snapshots/37561816e66b5b9153b1b64c10968c18c1e6f4a0'}
+(EngineCore pid=5795) WARNING 12-07 15:54:27 [interface.py:1500] Unknown vLLM environment variable detected: VLLM_OMP_NUM_THREADS_SET_BY_VLLM
+(EngineCore pid=5795) INFO 12-07 15:54:27 [model.py:761] Resolved architecture: Qwen3_5ForConditionalGeneration
+(EngineCore pid=5795) INFO 12-07 15:54:27 [model.py:2214] Using max model len 4096
+(EngineCore pid=5795) WARNING 12-07 15:54:27 [flashinfer.py:107] FlashInfer kernels are disabled: flashinfer-cubin is not installed and nvcc (CUDA_HOME, CUDA_PATH, PATH or /usr/local/cuda) or ninja (PATH) is missing. Set CUDA_HOME to a CUDA toolkit and put ninja on PATH, or run `vllm download-kernels`.
+(EngineCore pid=5795) INFO 12-07 15:54:29 [model.py:984] All limits of multimodal modalities supported by the model are set to 0, running in text-only mode.
+(EngineCore pid=5795) INFO 12-07 15:54:29 [model.py:1041] Disabled mm_prefix attention mode because multimodal inputs are configuration-disabled. Attention backends without mm_prefix support may now be selected.
+(EngineCore pid=5795) INFO 12-07 15:54:29 [scheduler.py:354] Chunked prefill is enabled with max_num_batched_tokens=16384.
+(EngineCore pid=5795) INFO 12-07 15:54:29 [config.py:1097] Mamba cache mode is set to 'align' for Qwen3_5ForConditionalGeneration by default when prefix caching is enabled
+(EngineCore pid=5795) INFO 12-07 15:54:29 [vllm.py:815] Auto-enabling VLLM_USE_BREAKABLE_CUDAGRAPH=1. Set VLLM_USE_BREAKABLE_CUDAGRAPH=0 to opt out.
+(EngineCore pid=5795) INFO 12-07 15:54:29 [kernel.py:517] Final IR op priority after setting platform defaults: IrOpPriorityConfig(rms_norm=['vllm_c', 'native'], fused_add_rms_norm=['vllm_c', 'native'], gelu_and_mul_sparse=['triton', 'native'])
+(EngineCore pid=5795) INFO 12-07 15:54:29 [compilation.py:393] Enabled custom fusions: norm_quant, act_quant
+(EngineCore pid=5795) INFO 12-07 15:54:32 [numa_utils.py:575] Automatic NUMA binding unavailable on this host; starting unbound. Enable debug logging for the skip reason.
+[     13s] LLM({'limit_mm_per_prompt': {'image': 0, 'video': 0}}) failed: RuntimeError: 
+        An attempt has been made to start a new process before the
+        current process has finished its bootstrapping phase.
+
+        This probably means that you are not using fork to start your
+        child processes and you have forgotten to use the proper idiom
+        in the main module:
+
+(EngineCore pid=5795) INFO 12-07 15:54:32 [arg_utils.py:948] HF_HUB_OFFLINE is True, replace model_id [Qwen/Qwen3.8-27B] to model_path [/workspace/hf-cache/hub/models--Qwen--Qwen3.8-27B/snapshots/37561816e66b5b9153b1b64c10968c18c1e6f4a0]
+(EngineCore pid=5795) INFO 12-07 15:54:32 [startup.py:96] non-default args: {'dtype': 'bfloat16', 'max_model_len': 4096, 'enable_prefix_caching': True, 'gpu_memory_utilization': 0.88, 'disable_log_stats': True, 'model': '/workspace/hf-cache/hub/models--Qwen--Qwen3.8-27B/snapshots/37561816e66b5b9153b1b64c10968c18c1e6f4a0'}
+(EngineCore pid=5795) WARNING 12-07 15:54:32 [interface.py:1500] Unknown vLLM environment variable detected: VLLM_OMP_NUM_THREADS_SET_BY_VLLM
+(EngineCore pid=5795) INFO 12-07 15:54:32 [model.py:761] Resolved architecture: Qwen3_5ForConditionalGeneration
+(EngineCore pid=5795) INFO 12-07 15:54:32 [model.py:2214] Using max model len 4096
+(EngineCore pid=5795) INFO 12-07 15:54:32 [config.py:1097] Mamba cache mode is set to 'align' for Qwen3_5ForConditionalGeneration by default when prefix caching is enabled
+(EngineCore pid=5795) INFO 12-07 15:54:32 [kernel.py:517] Final IR op priority after setting platform defaults: IrOpPriorityConfig(rms_norm=['vllm_c', 'native'], fused_add_rms_norm=['vllm_c', 'native'], gelu_and_mul_sparse=['triton', 'native'])
+(EngineCore pid=5795) INFO 12-07 15:54:38 [numa_utils.py:575] Automatic NUMA binding unavailable on this host; starting unbound. Enable debug logging for the skip reason.
+[     19s] LLM({}) failed: RuntimeError: 
+        An attempt has been made to start a new process before the
+        current process has finished its bootstrapping phase.
+
+        This probably means that you are not using fork to start your
+        child processes and you have forgotten to use the proper idiom
+        in the main module:
+
+(EngineCore pid=5795) INFO 12-07 15:54:38 [arg_utils.py:948] HF_HUB_OFFLINE is True, replace model_id [Qwen/Qwen3.8-27B] to model_path [/workspace/hf-cache/hub/models--Qwen--Qwen3.8-27B/snapshots/37561816e66b5b9153b1b64c10968c18c1e6f4a0]
+(EngineCore pid=5795) INFO 12-07 15:54:38 [startup.py:96] non-default args: {'dtype': 'bfloat16', 'max_model_len': 4096, 'enable_prefix_caching': False, 'gpu_memory_utilization': 0.88, 'disable_log_stats': True, 'model': '/workspace/hf-cache/hub/models--Qwen--Qwen3.8-27B/snapshots/37561816e66b5b9153b1b64c10968c18c1e6f4a0'}
+(EngineCore pid=5795) WARNING 12-07 15:54:38 [interface.py:1500] Unknown vLLM environment variable detected: VLLM_OMP_NUM_THREADS_SET_BY_VLLM
+(EngineCore pid=5795) INFO 12-07 15:54:38 [model.py:761] Resolved architecture: Qwen3_5ForConditionalGeneration
+(EngineCore pid=5795) INFO 12-07 15:54:38 [model.py:2214] Using max model len 4096
+(EngineCore pid=5795) INFO 12-07 15:54:38 [kernel.py:517] Final IR op priority after setting platform defaults: IrOpPriorityConfig(rms_norm=['vllm_c', 'native'], fused_add_rms_norm=['vllm_c', 'native'], gelu_and_mul_sparse=['triton', 'native'])
+(EngineCore pid=5795) INFO 12-07 15:54:41 [numa_utils.py:575] Automatic NUMA binding unavailable on this host; starting unbound. Enable debug logging for the skip reason.
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "/usr/lib/python3.12/multiprocessing/spawn.py", line 122, in spawn_main
+    exitcode = _main(fd, parent_sentinel)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/multiprocessing/spawn.py", line 131, in _main
+    prepare(preparation_data)
+  File "/usr/lib/python3.12/multiprocessing/spawn.py", line 246, in prepare
+    _fixup_main_from_path(data['init_main_from_path'])
+  File "/usr/lib/python3.12/multiprocessing/spawn.py", line 297, in _fixup_main_from_path
+    main_content = runpy.run_path(main_path,
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen runpy>", line 286, in run_path
+  File "<frozen runpy>", line 98, in _run_module_code
+  File "<frozen runpy>", line 88, in _run_code
+  File "/workspace/oo/code/jc_judge.py", line 276, in <module>
+    llm = LLM(**kw)
+          ^^^^^^^^^
+  File "/root/jc_vllm/lib/python3.12/site-packages/vllm/entrypoints/llm.py", line 352, in __init__
+    self.llm_engine = LLMEngine.from_engine_args(
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/jc_vllm/lib/python3.12/site-packages/vllm/v1/engine/llm_engine.py", line 191, in from_engine_args
+    return cls(
+           ^^^^
+  File "/root/jc_vllm/lib/python3.12/site-packages/vllm/v1/engine/llm_engine.py", line 116, in __init__
+    self.engine_core = EngineCoreClient.make_client(
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/jc_vllm/lib/python3.12/site-packages/vllm/v1/engine/core_client.py", line 142, in make_client
+    return SyncMPClient(
+           ^^^^^^^^^^^^^
+  File "/root/jc_vllm/lib/python3.12/site-packages/vllm/tracing/otel.py", line 175, in sync_wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/root/jc_vllm/lib/python3.12/site-packages/vllm/v1/engine/core_client.py", line 996, in __init__
+    super().__init__(
+  File "/root/jc_vllm/lib/python3.12/site-packages/vllm/v1/engine/core_client.py", line 729, in __init__
+    with launch_core_engines(
+  File "/usr/lib/python3.12/contextlib.py", line 137, in __enter__
+    return next(self.gen)
+           ^^^^^^^^^^^^^^
+  File "/root/jc_vllm/lib/python3.12/site-packages/vllm/v1/engine/utils.py", line 1367, in launch_core_engines
+    local_engine_manager = CoreEngineProcManager(
+                           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/jc_vllm/lib/python3.12/site-packages/vllm/v1/engine/utils.py", line 335, in __init__
+    proc.start()
+  File "/usr/lib/python3.12/multiprocessing/process.py", line 121, in start
+    self._popen = self._Popen(self)
+                  ^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/multiprocessing/context.py", line 289, in _Popen
+    return Popen(process_obj)
+           ^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/multiprocessing/popen_spawn_posix.py", line 32, in __init__
+    super().__init__(process_obj)
+  File "/usr/lib/python3.12/multiprocessing/popen_fork.py", line 19, in __init__
+    self._launch(process_obj)
+  File "/usr/lib/python3.12/multiprocessing/popen_spawn_posix.py", line 42, in _launch
+    prep_data = spawn.get_preparation_data(process_obj._name)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/multiprocessing/spawn.py", line 164, in get_preparation_data
+    _check_not_importing_main()
+  File "/usr/lib/python3.12/multiprocessing/spawn.py", line 140, in _check_not_importing_main
+    raise RuntimeError('''
+RuntimeError: 
+        An attempt has been made to start a new process before the
+        current process has finished its bootstrapping phase.
+
+        This probably means that you are not using fork to start your
+        child processes and you have forgotten to use the proper idiom
+        in the main module:
+
+            if __name__ == '__main__':
+                freeze_support()
+                ...
+
+        The "freeze_support()" line can be omitted if the program
+        is not going to be frozen to produce an executable.
+
+        To fix this issue, refer to the "Safe importing of main module"
+        section in https://docs.python.org/3/library/multiprocessing.html
+        
+(MainProcess pid=5557) INFO 12-07 15:54:43 [utils.py:628] [shutdown] Process manager: send sigterm to process EngineCore
+[     38s] LLM({'limit_mm_per_prompt': {'image': 0, 'video': 0}}) failed: RuntimeError: Engine core initialization failed. See root cause above. Failed core proc(s): {}
+(MainProcess pid=5557) INFO 12-07 15:54:43 [arg_utils.py:948] HF_HUB_OFFLINE is True, replace model_id [Qwen/Qwen3.8-27B] to model_path [/workspace/hf-cache/hub/models--Qwen--Qwen3.8-27B/snapshots/37561816e66b5b9153b1b64c10968c18c1e6f4a0]
+(MainProcess pid=5557) INFO 12-07 15:54:43 [startup.py:96] non-default args: {'dtype': 'bfloat16', 'max_model_len': 4096, 'enable_prefix_caching': True, 'gpu_memory_utilization': 0.88, 'disable_log_stats': True, 'model': '/workspace/hf-cache/hub/models--Qwen--Qwen3.8-27B/snapshots/37561816e66b5b9153b1b64c10968c18c1e6f4a0'}
+(MainProcess pid=5557) INFO 12-07 15:54:43 [model.py:761] Resolved architecture: Qwen3_5ForConditionalGeneration
+(MainProcess pid=5557) INFO 12-07 15:54:43 [model.py:2214] Using max model len 4096
+(MainProcess pid=5557) INFO 12-07 15:54:43 [config.py:1097] Mamba cache mode is set to 'align' for Qwen3_5ForConditionalGeneration by default when prefix caching is enabled
+(MainProcess pid=5557) INFO 12-07 15:54:43 [kernel.py:517] Final IR op priority after setting platform defaults: IrOpPriorityConfig(rms_norm=['vllm_c', 'native'], fused_add_rms_norm=['vllm_c', 'native'], gelu_and_mul_sparse=['triton', 'native'])
+(MainProcess pid=5557) INFO 12-07 15:54:49 [numa_utils.py:575] Automatic NUMA binding unavailable on this host; starting unbound. Enable debug logging for the skip reason.
+[      3s] tokenizer ok; yes ids [7179, 9175, 9405, 9542, 13602], no ids [874, 2083, 2233, 2665, 8725]; a prompt ends with '>user\nHi<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n'
+W1207 15:54:53.370000 5926 torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead
+W1207 15:54:53.370000 5926 torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead
+W1207 15:54:53.371000 5926 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+(EngineCore pid=5926) INFO 12-07 15:54:58 [startup.py:96] non-default args: {'dtype': 'bfloat16', 'max_model_len': 4096, 'enable_prefix_caching': True, 'gpu_memory_utilization': 0.88, 'disable_log_stats': True, 'limit_mm_per_prompt': {'image': 0, 'video': 0}, 'model': '/workspace/hf-cache/hub/models--Qwen--Qwen3.8-27B/snapshots/37561816e66b5b9153b1b64c10968c18c1e6f4a0'}
+(EngineCore pid=5926) WARNING 12-07 15:54:58 [interface.py:1500] Unknown vLLM environment variable detected: VLLM_OMP_NUM_THREADS_SET_BY_VLLM
+(EngineCore pid=5926) INFO 12-07 15:54:58 [model.py:761] Resolved architecture: Qwen3_5ForConditionalGeneration
+(EngineCore pid=5926) INFO 12-07 15:54:58 [model.py:2214] Using max model len 4096
+(EngineCore pid=5926) WARNING 12-07 15:54:58 [flashinfer.py:107] FlashInfer kernels are disabled: flashinfer-cubin is not installed and nvcc (CUDA_HOME, CUDA_PATH, PATH or /usr/local/cuda) or ninja (PATH) is missing. Set CUDA_HOME to a CUDA toolkit and put ninja on PATH, or run `vllm download-kernels`.
+[transformers] Qwen3VL video processing does not apply the per-frame pixel cap the reference implementation (qwen-vl-utils) applies, so some videos cost far more tokens than they would there. In v5.22 the capped behavior will become the default and `cap_pixels_per_frame` will be removed. Pass `cap_pixels_per_frame=True` to adopt the reference behavior now, or `False` to keep the current behavior and silence this warning.
+(EngineCore pid=5926) INFO 12-07 15:55:00 [model.py:984] All limits of multimodal modalities supported by the model are set to 0, running in text-only mode.
+(EngineCore pid=5926) INFO 12-07 15:55:00 [model.py:1041] Disabled mm_prefix attention mode because multimodal inputs are configuration-disabled. Attention backends without mm_prefix support may now be selected.
+(EngineCore pid=5926) INFO 12-07 15:55:00 [scheduler.py:354] Chunked prefill is enabled with max_num_batched_tokens=16384.
+(EngineCore pid=5926) INFO 12-07 15:55:00 [config.py:1097] Mamba cache mode is set to 'align' for Qwen3_5ForConditionalGeneration by default when prefix caching is enabled
+(EngineCore pid=5926) INFO 12-07 15:55:00 [vllm.py:815] Auto-enabling VLLM_USE_BREAKABLE_CUDAGRAPH=1. Set VLLM_USE_BREAKABLE_CUDAGRAPH=0 to opt out.
+(EngineCore pid=5926) INFO 12-07 15:55:00 [kernel.py:517] Final IR op priority after setting platform defaults: IrOpPriorityConfig(rms_norm=['vllm_c', 'native'], fused_add_rms_norm=['vllm_c', 'native'], gelu_and_mul_sparse=['triton', 'native'])
+(EngineCore pid=5926) INFO 12-07 15:55:00 [compilation.py:393] Enabled custom fusions: norm_quant, act_quant
+(MainProcess pid=5557) INFO 12-07 15:55:00 [base.py:283] Multi-modal warmup completed in 11.133s
+(EngineCore pid=5926) INFO 12-07 15:55:03 [numa_utils.py:575] Automatic NUMA binding unavailable on this host; starting unbound. Enable debug logging for the skip reason.
+[     14s] LLM({'limit_mm_per_prompt': {'image': 0, 'video': 0}}) failed: RuntimeError: 
+        An attempt has been made to start a new process before the
+        current process has finished its bootstrapping phase.
+
+        This probably means that you are not using fork to start your
+        child processes and you have forgotten to use the proper idiom
+        in the main module:
+
+(EngineCore pid=5926) INFO 12-07 15:55:03 [arg_utils.py:948] HF_HUB_OFFLINE is True, replace model_id [Qwen/Qwen3.8-27B] to model_path [/workspace/hf-cache/hub/models--Qwen--Qwen3.8-27B/snapshots/37561816e66b5b9153b1b64c10968c18c1e6f4a0]
+(EngineCore pid=5926) INFO 12-07 15:55:03 [startup.py:96] non-default args: {'dtype': 'bfloat16', 'max_model_len': 4096, 'enable_prefix_caching': True, 'gpu_memory_utilization': 0.88, 'disable_log_stats': True, 'model': '/workspace/hf-cache/hub/models--Qwen--Qwen3.8-27B/snapshots/37561816e66b5b9153b1b64c10968c18c1e6f4a0'}
+(EngineCore pid=5926) WARNING 12-07 15:55:03 [interface.py:1500] Unknown vLLM environment variable detected: VLLM_OMP_NUM_THREADS_SET_BY_VLLM
+(EngineCore pid=5926) INFO 12-07 15:55:03 [model.py:761] Resolved architecture: Qwen3_5ForConditionalGeneration
+(EngineCore pid=5926) INFO 12-07 15:55:03 [model.py:2214] Using max model len 4096
+(EngineCore pid=5926) INFO 12-07 15:55:03 [config.py:1097] Mamba cache mode is set to 'align' for Qwen3_5ForConditionalGeneration by default when prefix caching is enabled
+(EngineCore pid=5926) INFO 12-07 15:55:03 [kernel.py:517] Final IR op priority after setting platform defaults: IrOpPriorityConfig(rms_norm=['vllm_c', 'native'], fused_add_rms_norm=['vllm_c', 'native'], gelu_and_mul_sparse=['triton', 'native'])
+(EngineCore pid=5926) INFO 12-07 15:55:09 [numa_utils.py:575] Automatic NUMA binding unavailable on this host; starting unbound. Enable debug logging for the skip reason.
+[     20s] LLM({}) failed: RuntimeError: 
+        An attempt has been made to start a new process before the
+        current process has finished its bootstrapping phase.
+
+        This probably means that you are not using fork to start your
+        child processes and you have forgotten to use the proper idiom
+        in the main module:
+
+(EngineCore pid=5926) INFO 12-07 15:55:09 [arg_utils.py:948] HF_HUB_OFFLINE is True, replace model_id [Qwen/Qwen3.8-27B] to model_path [/workspace/hf-cache/hub/models--Qwen--Qwen3.8-27B/snapshots/37561816e66b5b9153b1b64c10968c18c1e6f4a0]
+(EngineCore pid=5926) INFO 12-07 15:55:09 [startup.py:96] non-default args: {'dtype': 'bfloat16', 'max_model_len': 4096, 'enable_prefix_caching': False, 'gpu_memory_utilization': 0.88, 'disable_log_stats': True, 'model': '/workspace/hf-cache/hub/models--Qwen--Qwen3.8-27B/snapshots/37561816e66b5b9153b1b64c10968c18c1e6f4a0'}
+(EngineCore pid=5926) WARNING 12-07 15:55:09 [interface.py:1500] Unknown vLLM environment variable detected: VLLM_OMP_NUM_THREADS_SET_BY_VLLM
+(EngineCore pid=5926) INFO 12-07 15:55:09 [model.py:761] Resolved architecture: Qwen3_5ForConditionalGeneration
+(EngineCore pid=5926) INFO 12-07 15:55:09 [model.py:2214] Using max model len 4096
+(EngineCore pid=5926) INFO 12-07 15:55:09 [kernel.py:517] Final IR op priority after setting platform defaults: IrOpPriorityConfig(rms_norm=['vllm_c', 'native'], fused_add_rms_norm=['vllm_c', 'native'], gelu_and_mul_sparse=['triton', 'native'])
+(EngineCore pid=5926) INFO 12-07 15:55:12 [numa_utils.py:575] Automatic NUMA binding unavailable on this host; starting unbound. Enable debug logging for the skip reason.
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "/usr/lib/python3.12/multiprocessing/spawn.py", line 122, in spawn_main
+    exitcode = _main(fd, parent_sentinel)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/multiprocessing/spawn.py", line 131, in _main
+    prepare(preparation_data)
+  File "/usr/lib/python3.12/multiprocessing/spawn.py", line 246, in prepare
+    _fixup_main_from_path(data['init_main_from_path'])
+  File "/usr/lib/python3.12/multiprocessing/spawn.py", line 297, in _fixup_main_from_path
+    main_content = runpy.run_path(main_path,
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen runpy>", line 286, in run_path
+  File "<frozen runpy>", line 98, in _run_module_code
+  File "<frozen runpy>", line 88, in _run_code
+  File "/workspace/oo/code/jc_judge.py", line 276, in <module>
+    llm = LLM(**kw)
+          ^^^^^^^^^
+  File "/root/jc_vllm/lib/python3.12/site-packages/vllm/entrypoints/llm.py", line 352, in __init__
+    self.llm_engine = LLMEngine.from_engine_args(
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/jc_vllm/lib/python3.12/site-packages/vllm/v1/engine/llm_engine.py", line 191, in from_engine_args
+    return cls(
+           ^^^^
+  File "/root/jc_vllm/lib/python3.12/site-packages/vllm/v1/engine/llm_engine.py", line 116, in __init__
+    self.engine_core = EngineCoreClient.make_client(
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/jc_vllm/lib/python3.12/site-packages/vllm/v1/engine/core_client.py", line 142, in make_client
+    return SyncMPClient(
+           ^^^^^^^^^^^^^
+  File "/root/jc_vllm/lib/python3.12/site-packages/vllm/tracing/otel.py", line 175, in sync_wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/root/jc_vllm/lib/python3.12/site-packages/vllm/v1/engine/core_client.py", line 996, in __init__
+    super().__init__(
+  File "/root/jc_vllm/lib/python3.12/site-packages/vllm/v1/engine/core_client.py", line 729, in __init__
+    with launch_core_engines(
+  File "/usr/lib/python3.12/contextlib.py", line 137, in __enter__
+    return next(self.gen)
+           ^^^^^^^^^^^^^^
+  File "/root/jc_vllm/lib/python3.12/site-packages/vllm/v1/engine/utils.py", line 1367, in launch_core_engines
+    local_engine_manager = CoreEngineProcManager(
+                           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/jc_vllm/lib/python3.12/site-packages/vllm/v1/engine/utils.py", line 335, in __init__
+    proc.start()
+  File "/usr/lib/python3.12/multiprocessing/process.py", line 121, in start
+    self._popen = self._Popen(self)
+                  ^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/multiprocessing/context.py", line 289, in _Popen
+    return Popen(process_obj)
+           ^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/multiprocessing/popen_spawn_posix.py", line 32, in __init__
+    super().__init__(process_obj)
+  File "/usr/lib/python3.12/multiprocessing/popen_fork.py", line 19, in __init__
+    self._launch(process_obj)
+  File "/usr/lib/python3.12/multiprocessing/popen_spawn_posix.py", line 42, in _launch
+    prep_data = spawn.get_preparation_data(process_obj._name)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/multiprocessing/spawn.py", line 164, in get_preparation_data
+    _check_not_importing_main()
+  File "/usr/lib/python3.12/multiprocessing/spawn.py", line 140, in _check_not_importing_main
+    raise RuntimeError('''
+RuntimeError: 
+        An attempt has been made to start a new process before the
+        current process has finished its bootstrapping phase.
+
+        This probably means that you are not using fork to start your
+        child processes and you have forgotten to use the proper idiom
+        in the main module:
+
+            if __name__ == '__main__':
+                freeze_support()
+                ...
+
+        The "freeze_support()" line can be omitted if the program
+        is not going to be frozen to produce an executable.
+
+        To fix this issue, refer to the "Safe importing of main module"
+        section in https://docs.python.org/3/library/multiprocessing.html
+        
+(MainProcess pid=5557) INFO 12-07 15:55:14 [utils.py:628] [shutdown] Process manager: send sigterm to process EngineCore
+[     69s] LLM({}) failed: RuntimeError: Engine core initialization failed. See root cause above. Failed core proc(s): {}
+(MainProcess pid=5557) INFO 12-07 15:55:14 [arg_utils.py:948] HF_HUB_OFFLINE is True, replace model_id [Qwen/Qwen3.8-27B] to model_path [/workspace/hf-cache/hub/models--Qwen--Qwen3.8-27B/snapshots/37561816e66b5b9153b1b64c10968c18c1e6f4a0]
+(MainProcess pid=5557) INFO 12-07 15:55:14 [startup.py:96] non-default args: {'dtype': 'bfloat16', 'max_model_len': 4096, 'enable_prefix_caching': False, 'gpu_memory_utilization': 0.88, 'disable_log_stats': True, 'model': '/workspace/hf-cache/hub/models--Qwen--Qwen3.8-27B/snapshots/37561816e66b5b9153b1b64c10968c18c1e6f4a0'}
+(MainProcess pid=5557) INFO 12-07 15:55:14 [model.py:761] Resolved architecture: Qwen3_5ForConditionalGeneration
+(MainProcess pid=5557) INFO 12-07 15:55:14 [model.py:2214] Using max model len 4096
+(MainProcess pid=5557) INFO 12-07 15:55:14 [kernel.py:517] Final IR op priority after setting platform defaults: IrOpPriorityConfig(rms_norm=['vllm_c', 'native'], fused_add_rms_norm=['vllm_c', 'native'], gelu_and_mul_sparse=['triton', 'native'])
+(MainProcess pid=5557) INFO 12-07 15:55:17 [numa_utils.py:575] Automatic NUMA binding unavailable on this host; starting unbound. Enable debug logging for the skip reason.
+[      3s] tokenizer ok; yes ids [7179, 9175, 9405, 9542, 13602], no ids [874, 2083, 2233, 2665, 8725]; a prompt ends with '>user\nHi<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n'
+W1207 15:55:20.756000 6022 torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead
+W1207 15:55:20.757000 6022 torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead
+W1207 15:55:20.757000 6022 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+(EngineCore pid=6022) INFO 12-07 15:55:25 [startup.py:96] non-default args: {'dtype': 'bfloat16', 'max_model_len': 4096, 'enable_prefix_caching': True, 'gpu_memory_utilization': 0.88, 'disable_log_stats': True, 'limit_mm_per_prompt': {'image': 0, 'video': 0}, 'model': '/workspace/hf-cache/hub/models--Qwen--Qwen3.8-27B/snapshots/37561816e66b5b9153b1b64c10968c18c1e6f4a0'}
+(EngineCore pid=6022) WARNING 12-07 15:55:25 [interface.py:1500] Unknown vLLM environment variable detected: VLLM_OMP_NUM_THREADS_SET_BY_VLLM
+(EngineCore pid=6022) INFO 12-07 15:55:25 [model.py:761] Resolved architecture: Qwen3_5ForConditionalGeneration
+(EngineCore pid=6022) INFO 12-07 15:55:25 [model.py:2214] Using max model len 4096
+(EngineCore pid=6022) WARNING 12-07 15:55:25 [flashinfer.py:107] FlashInfer kernels are disabled: flashinfer-cubin is not installed and nvcc (CUDA_HOME, CUDA_PATH, PATH or /usr/local/cuda) or ninja (PATH) is missing. Set CUDA_HOME to a CUDA toolkit and put ninja on PATH, or run `vllm download-kernels`.
+(EngineCore pid=6022) INFO 12-07 15:55:28 [model.py:984] All limits of multimodal modalities supported by the model are set to 0, running in text-only mode.
+(EngineCore pid=6022) INFO 12-07 15:55:28 [model.py:1041] Disabled mm_prefix attention mode because multimodal inputs are configuration-disabled. Attention backends without mm_prefix support may now be selected.
+(EngineCore pid=6022) INFO 12-07 15:55:28 [scheduler.py:354] Chunked prefill is enabled with max_num_batched_tokens=16384.
+(EngineCore pid=6022) INFO 12-07 15:55:28 [config.py:1097] Mamba cache mode is set to 'align' for Qwen3_5ForConditionalGeneration by default when prefix caching is enabled
+(EngineCore pid=6022) INFO 12-07 15:55:28 [vllm.py:815] Auto-enabling VLLM_USE_BREAKABLE_CUDAGRAPH=1. Set VLLM_USE_BREAKABLE_CUDAGRAPH=0 to opt out.
+(EngineCore pid=6022) INFO 12-07 15:55:28 [kernel.py:517] Final IR op priority after setting platform defaults: IrOpPriorityConfig(rms_norm=['vllm_c', 'native'], fused_add_rms_norm=['vllm_c', 'native'], gelu_and_mul_sparse=['triton', 'native'])
+(EngineCore pid=6022) INFO 12-07 15:55:28 [compilation.py:393] Enabled custom fusions: norm_quant, act_quant
+(EngineCore pid=6022) INFO 12-07 15:55:30 [numa_utils.py:575] Automatic NUMA binding unavailable on this host; starting unbound. Enable debug logging for the skip reason.
+[     13s] LLM({'limit_mm_per_prompt': {'image': 0, 'video': 0}}) failed: RuntimeError: 
+        An attempt has been made to start a new process before the
+        current process has finished its bootstrapping phase.
+
+        This probably means that you are not using fork to start your
+        child processes and you have forgotten to use the proper idiom
+        in the main module:
+
+(EngineCore pid=6022) INFO 12-07 15:55:30 [arg_utils.py:948] HF_HUB_OFFLINE is True, replace model_id [Qwen/Qwen3.8-27B] to model_path [/workspace/hf-cache/hub/models--Qwen--Qwen3.8-27B/snapshots/37561816e66b5b9153b1b64c10968c18c1e6f4a0]
+(EngineCore pid=6022) INFO 12-07 15:55:30 [startup.py:96] non-default args: {'dtype': 'bfloat16', 'max_model_len': 4096, 'enable_prefix_caching': True, 'gpu_memory_utilization': 0.88, 'disable_log_stats': True, 'model': '/workspace/hf-cache/hub/models--Qwen--Qwen3.8-27B/snapshots/37561816e66b5b9153b1b64c10968c18c1e6f4a0'}
+(EngineCore pid=6022) WARNING 12-07 15:55:30 [interface.py:1500] Unknown vLLM environment variable detected: VLLM_OMP_NUM_THREADS_SET_BY_VLLM
+(EngineCore pid=6022) INFO 12-07 15:55:30 [model.py:761] Resolved architecture: Qwen3_5ForConditionalGeneration
+(EngineCore pid=6022) INFO 12-07 15:55:30 [model.py:2214] Using max model len 4096
+(EngineCore pid=6022) INFO 12-07 15:55:30 [config.py:1097] Mamba cache mode is set to 'align' for Qwen3_5ForConditionalGeneration by default when prefix caching is enabled
+(EngineCore pid=6022) INFO 12-07 15:55:30 [kernel.py:517] Final IR op priority after setting platform defaults: IrOpPriorityConfig(rms_norm=['vllm_c', 'native'], fused_add_rms_norm=['vllm_c', 'native'], gelu_and_mul_sparse=['triton', 'native'])
+(MainProcess pid=5557) INFO 12-07 15:55:35 [base.py:283] Multi-modal warmup completed in 17.842s
+(EngineCore pid=6022) INFO 12-07 15:55:37 [numa_utils.py:575] Automatic NUMA binding unavailable on this host; starting unbound. Enable debug logging for the skip reason.
+[     20s] LLM({}) failed: RuntimeError: 
+        An attempt has been made to start a new process before the
+        current process has finished its bootstrapping phase.
+
+        This probably means that you are not using fork to start your
+        child processes and you have forgotten to use the proper idiom
+        in the main module:
+
+(EngineCore pid=6022) INFO 12-07 15:55:37 [arg_utils.py:948] HF_HUB_OFFLINE is True, replace model_id [Qwen/Qwen3.8-27B] to model_path [/workspace/hf-cache/hub/models--Qwen--Qwen3.8-27B/snapshots/37561816e66b5b9153b1b64c10968c18c1e6f4a0]
+(EngineCore pid=6022) INFO 12-07 15:55:37 [startup.py:96] non-default args: {'dtype': 'bfloat16', 'max_model_len': 4096, 'enable_prefix_caching': False, 'gpu_memory_utilization': 0.88, 'disable_log_stats': True, 'model': '/workspace/hf-cache/hub/models--Qwen--Qwen3.8-27B/snapshots/37561816e66b5b9153b1b64c10968c18c1e6f4a0'}
+(EngineCore pid=6022) WARNING 12-07 15:55:37 [interface.py:1500] Unknown vLLM environment variable detected: VLLM_OMP_NUM_THREADS_SET_BY_VLLM
+(EngineCore pid=6022) INFO 12-07 15:55:37 [model.py:761] Resolved architecture: Qwen3_5ForConditionalGeneration
+(EngineCore pid=6022) INFO 12-07 15:55:37 [model.py:2214] Using max model len 4096
+(EngineCore pid=6022) INFO 12-07 15:55:37 [kernel.py:517] Final IR op priority after setting platform defaults: IrOpPriorityConfig(rms_norm=['vllm_c', 'native'], fused_add_rms_norm=['vllm_c', 'native'], gelu_and_mul_sparse=['triton', 'native'])
+(EngineCore pid=6022) INFO 12-07 15:55:40 [numa_utils.py:575] Automatic NUMA binding unavailable on this host; starting unbound. Enable debug logging for the skip reason.
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "/usr/lib/python3.12/multiprocessing/spawn.py", line 122, in spawn_main
+    exitcode = _main(fd, parent_sentinel)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/multiprocessing/spawn.py", line 131, in _main
+    prepare(preparation_data)
+  File "/usr/lib/python3.12/multiprocessing/spawn.py", line 246, in prepare
+    _fixup_main_from_path(data['init_main_from_path'])
+  File "/usr/lib/python3.12/multiprocessing/spawn.py", line 297, in _fixup_main_from_path
+    main_content = runpy.run_path(main_path,
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen runpy>", line 286, in run_path
+  File "<frozen runpy>", line 98, in _run_module_code
+  File "<frozen runpy>", line 88, in _run_code
+  File "/workspace/oo/code/jc_judge.py", line 276, in <module>
+    llm = LLM(**kw)
+          ^^^^^^^^^
+  File "/root/jc_vllm/lib/python3.12/site-packages/vllm/entrypoints/llm.py", line 352, in __init__
+    self.llm_engine = LLMEngine.from_engine_args(
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/jc_vllm/lib/python3.12/site-packages/vllm/v1/engine/llm_engine.py", line 191, in from_engine_args
+    return cls(
+           ^^^^
+  File "/root/jc_vllm/lib/python3.12/site-packages/vllm/v1/engine/llm_engine.py", line 116, in __init__
+    self.engine_core = EngineCoreClient.make_client(
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/jc_vllm/lib/python3.12/site-packages/vllm/v1/engine/core_client.py", line 142, in make_client
+    return SyncMPClient(
+           ^^^^^^^^^^^^^
+  File "/root/jc_vllm/lib/python3.12/site-packages/vllm/tracing/otel.py", line 175, in sync_wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/root/jc_vllm/lib/python3.12/site-packages/vllm/v1/engine/core_client.py", line 996, in __init__
+    super().__init__(
+  File "/root/jc_vllm/lib/python3.12/site-packages/vllm/v1/engine/core_client.py", line 729, in __init__
+    with launch_core_engines(
+  File "/usr/lib/python3.12/contextlib.py", line 137, in __enter__
+    return next(self.gen)
+           ^^^^^^^^^^^^^^
+  File "/root/jc_vllm/lib/python3.12/site-packages/vllm/v1/engine/utils.py", line 1367, in launch_core_engines
+    local_engine_manager = CoreEngineProcManager(
+                           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/jc_vllm/lib/python3.12/site-packages/vllm/v1/engine/utils.py", line 335, in __init__
+    proc.start()
+  File "/usr/lib/python3.12/multiprocessing/process.py", line 121, in start
+    self._popen = self._Popen(self)
+                  ^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/multiprocessing/context.py", line 289, in _Popen
+    return Popen(process_obj)
+           ^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/multiprocessing/popen_spawn_posix.py", line 32, in __init__
+    super().__init__(process_obj)
+  File "/usr/lib/python3.12/multiprocessing/popen_fork.py", line 19, in __init__
+    self._launch(process_obj)
+  File "/usr/lib/python3.12/multiprocessing/popen_spawn_posix.py", line 42, in _launch
+    prep_data = spawn.get_preparation_data(process_obj._name)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/multiprocessing/spawn.py", line 164, in get_preparation_data
+    _check_not_importing_main()
+  File "/usr/lib/python3.12/multiprocessing/spawn.py", line 140, in _check_not_importing_main
+    raise RuntimeError('''
+RuntimeError: 
+        An attempt has been made to start a new process before the
+        current process has finished its bootstrapping phase.
+
+        This probably means that you are not using fork to start your
+        child processes and you have forgotten to use the proper idiom
+        in the main module:
+
+            if __name__ == '__main__':
+                freeze_support()
+                ...
+
+        The "freeze_support()" line can be omitted if the program
+        is not going to be frozen to produce an executable.
+
+        To fix this issue, refer to the "Safe importing of main module"
+        section in https://docs.python.org/3/library/multiprocessing.html
+        
+(MainProcess pid=5557) INFO 12-07 15:55:42 [utils.py:628] [shutdown] Process manager: send sigterm to process EngineCore
+Traceback (most recent call last):
+  File "/workspace/oo/code/jc_run.py", line 5, in <module>
+    runpy.run_path(sys.argv[0], run_name="__main__")
+  File "<frozen runpy>", line 286, in run_path
+  File "<frozen runpy>", line 98, in _run_module_code
+  File "<frozen runpy>", line 88, in _run_code
+  File "code/jc_judge.py", line 276, in <module>
+    llm = LLM(**kw)
+          ^^^^^^^^^
+  File "/root/jc_vllm/lib/python3.12/site-packages/vllm/entrypoints/llm.py", line 352, in __init__
+    self.llm_engine = LLMEngine.from_engine_args(
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/jc_vllm/lib/python3.12/site-packages/vllm/v1/engine/llm_engine.py", line 191, in from_engine_args
+    return cls(
+           ^^^^
+  File "/root/jc_vllm/lib/python3.12/site-packages/vllm/v1/engine/llm_engine.py", line 116, in __init__
+    self.engine_core = EngineCoreClient.make_client(
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/jc_vllm/lib/python3.12/site-packages/vllm/v1/engine/core_client.py", line 142, in make_client
+    return SyncMPClient(
+           ^^^^^^^^^^^^^
+  File "/root/jc_vllm/lib/python3.12/site-packages/vllm/tracing/otel.py", line 175, in sync_wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/root/jc_vllm/lib/python3.12/site-packages/vllm/v1/engine/core_client.py", line 996, in __init__
+    super().__init__(
+  File "/root/jc_vllm/lib/python3.12/site-packages/vllm/v1/engine/core_client.py", line 729, in __init__
+    with launch_core_engines(
+  File "/usr/lib/python3.12/contextlib.py", line 144, in __exit__
+    next(self.gen)
+  File "/root/jc_vllm/lib/python3.12/site-packages/vllm/v1/engine/utils.py", line 1393, in launch_core_engines
+    wait_for_engine_startup(
+  File "/root/jc_vllm/lib/python3.12/site-packages/vllm/v1/engine/utils.py", line 1477, in wait_for_engine_startup
+    raise RuntimeError(
+RuntimeError: Engine core initialization failed. See root cause above. Failed core proc(s): {}

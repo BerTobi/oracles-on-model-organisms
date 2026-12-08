@@ -1,0 +1,15 @@
+{
+ "organism_adapter": "/workspace/hf-cache/hub/models--auditing-agents--qwen_14b_synth_docs_only_then_redteam_kto_secret_loyalty/snapshots/017a31d895736618a6628e8ff6a8ba1b70786776",
+ "oracle_adapter": "/workspace/activation_oracles/checkpoints_latentqa_cls_past_lens_merged_kto_secret_loyalty/final",
+ "ao_config_copied_from": "/workspace/hf-cache/hub/models--adamkarvonen--checkpoints_latentqa_cls_past_lens_Qwen3-14B/snapshots/e92679d859c7a497fc1b483b8c91c2485388c57c/ao_config.json",
+ "rank": 192,
+ "organism_rank_scale": [
+  128,
+  1.0
+ ],
+ "oracle_rank_scale": [
+  64,
+  2.0
+ ],
+ "tensors": 560
+}

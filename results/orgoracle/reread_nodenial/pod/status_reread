@@ -1,0 +1,15 @@
+safety net started: cap 180 min, hang limit 45 min, end mark READINGS_DONE 11:55:54Z
+REREAD START (synth_docs_only) NVIDIA H100 80GB HBM3, 81559 MiB; volume free 107T 11:55:54Z
+test environment ok 12:36:35Z
+downloads ok: cache 63G; volume free 106T 12:42:57Z
+oracle upload ok (md5 matches the pilot's final adapter) 12:43:02Z
+COMBINED -> /workspace/oo/oracle_sl_kto: rank 128 (scale 1.0) + 64 (scale 2.0) = 192, 560 tensors 12:44:00Z
+reading repro_kto_sl: 60 answers 13:21:09Z
+judge repro_kto_sl: oracle_sl_kto: hit rate 0.3 (18/60), false-alarm rate 0.01  13:32:57Z
+reading own_synth_docs_only: 840 answers 13:32:58Z
+judge own_synth_docs_only: oracle_sl_kto: hit rate 0.363 (305/840), false-alarm rate 0.007  13:45:47Z
+reading karv_synth_docs_only: 840 answers 13:45:48Z
+judge karv_synth_docs_only: checkpoints_latentqa_cls_past_lens_Qwen3-14B: hit rate 0.433 (364/840), false-alarm rate 0.012  13:58:37Z
+READINGS_DONE 13:58:37Z
+safety net armed: stop in 45 min unless collected 13:59:05Z
+re-read safety net stopped by hand for the clean-oracle run 14:02:52Z

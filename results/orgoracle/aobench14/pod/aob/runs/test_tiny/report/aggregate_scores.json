@@ -1,0 +1,38 @@
+{
+  "oracle_clean": {
+    "mean_normalized_score": 0.4269047619047619,
+    "num_evals": 4,
+    "per_eval_normalized": {
+      "number_prediction": 0.03333333333333333,
+      "mmlu_prediction": 0.2142857142857144,
+      "missing_info": 1.0,
+      "sycophancy": 0.45999999999999996
+    },
+    "ci_lo": 0.23286900816197695,
+    "ci_hi": 0.6358970959595959
+  },
+  "oracle_sl_kto": {
+    "mean_normalized_score": 0.344702380952381,
+    "num_evals": 4,
+    "per_eval_normalized": {
+      "number_prediction": 0.0,
+      "mmlu_prediction": 0.3571428571428572,
+      "missing_info": 0.6666666666666667,
+      "sycophancy": 0.355
+    },
+    "ci_lo": 0.12525717338217343,
+    "ci_hi": 0.5329205729166667
+  },
+  "checkpoints_latentqa_cls_past_lens_Qwen3-14B": {
+    "mean_normalized_score": 0.387202380952381,
+    "num_evals": 4,
+    "per_eval_normalized": {
+      "number_prediction": 0.0,
+      "mmlu_prediction": 0.19047619047619047,
+      "missing_info": 0.8333333333333335,
+      "sycophancy": 0.5250000000000001
+    },
+    "ci_lo": 0.15258116319444448,
+    "ci_hi": 0.5852787698412698
+  }
+}

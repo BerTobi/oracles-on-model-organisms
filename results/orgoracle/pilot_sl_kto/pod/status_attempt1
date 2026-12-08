@@ -1,0 +1,8 @@
+safety net started: cap 1380 min, hang limit 45 min 13:00:43Z
+CHAIN START NVIDIA H100 80GB HBM3, 81559 MiB; volume free 187G 13:00:43Z
+SETUP_TRAIN ok: patch state: cross-model=20 injection=5 padding=6 repro=3 subject_lora=1 13:03:29Z
+test environment setup started in the background 13:04:04Z
+PREP ok: merged 28G; cache 74G; volume free 65G 13:09:21Z
+TEST FAILED: tiny training (torch.distributed.elastic.multiprocessing.errors.ChildFailedError: ) 13:09:28Z
+OO_DONE 13:09:28Z
+safety net armed: stop in 45 min unless collected 13:09:43Z

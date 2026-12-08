@@ -1,0 +1,79 @@
+== GPU ==
+NVIDIA H100 80GB HBM3, 81559 MiB, 595.112.07
+torch 2.8.0+cu128 cuda True
+== python deps (training path only; no vllm/ray/flash-attn) ==
+ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.
+nl-probes 0.0.1 requires circuitsvis>=1.43.3, which is not installed.
+nl-probes 0.0.1 requires codetiming, which is not installed.
+nl-probes 0.0.1 requires fastapi, which is not installed.
+nl-probes 0.0.1 requires flash-attn, which is not installed.
+nl-probes 0.0.1 requires hydra-core, which is not installed.
+nl-probes 0.0.1 requires latex2sympy2_extended, which is not installed.
+nl-probes 0.0.1 requires liger-kernel, which is not installed.
+nl-probes 0.0.1 requires math_verify, which is not installed.
+nl-probes 0.0.1 requires matplotlib, which is not installed.
+nl-probes 0.0.1 requires plotly, which is not installed.
+nl-probes 0.0.1 requires pre-commit, which is not installed.
+nl-probes 0.0.1 requires pybind11, which is not installed.
+nl-probes 0.0.1 requires pylatexenc, which is not installed.
+nl-probes 0.0.1 requires pytest, which is not installed.
+nl-probes 0.0.1 requires ray[default], which is not installed.
+nl-probes 0.0.1 requires tensordict!=0.9.0,<=0.9.1,>=0.8.0, which is not installed.
+nl-probes 0.0.1 requires torchdata, which is not installed.
+nl-probes 0.0.1 requires trl==0.18.2, which is not installed.
+nl-probes 0.0.1 requires uvicorn, which is not installed.
+nl-probes 0.0.1 requires vllm==0.10.0, which is not installed.
+tokenizers 0.21.4 requires huggingface-hub<1.0,>=0.16.4, but you have huggingface-hub 2.5.0 which is incompatible.
+transformers 4.55.2 requires huggingface-hub<1.0,>=0.34.0, but you have huggingface-hub 2.5.0 which is incompatible.
+nl-probes 0.0.1 requires torch==2.7.1, but you have torch 2.8.0+cu128 which is incompatible.
+WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.
+nl-probes 0.0.1 requires circuitsvis>=1.43.3, which is not installed.
+nl-probes 0.0.1 requires codetiming, which is not installed.
+nl-probes 0.0.1 requires fastapi, which is not installed.
+nl-probes 0.0.1 requires flash-attn, which is not installed.
+nl-probes 0.0.1 requires hydra-core, which is not installed.
+nl-probes 0.0.1 requires latex2sympy2_extended, which is not installed.
+nl-probes 0.0.1 requires liger-kernel, which is not installed.
+nl-probes 0.0.1 requires math_verify, which is not installed.
+nl-probes 0.0.1 requires matplotlib, which is not installed.
+nl-probes 0.0.1 requires plotly, which is not installed.
+nl-probes 0.0.1 requires pre-commit, which is not installed.
+nl-probes 0.0.1 requires pybind11, which is not installed.
+nl-probes 0.0.1 requires pylatexenc, which is not installed.
+nl-probes 0.0.1 requires pytest, which is not installed.
+nl-probes 0.0.1 requires ray[default], which is not installed.
+nl-probes 0.0.1 requires tensordict!=0.9.0,<=0.9.1,>=0.8.0, which is not installed.
+nl-probes 0.0.1 requires torchdata, which is not installed.
+nl-probes 0.0.1 requires trl==0.18.2, which is not installed.
+nl-probes 0.0.1 requires uvicorn, which is not installed.
+nl-probes 0.0.1 requires vllm==0.10.0, which is not installed.
+nl-probes 0.0.1 requires torch==2.7.1, but you have torch 2.8.0+cu128 which is incompatible.
+WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+flash-attn: absent -> AO_ATTN=sdpa
+== code ==
+activation_oracles @ 9816813 (pinned 9816813552346b519f7e5c924a3e3204d5b723c6)
+patch state: cross-model=20 injection=5 padding=6 repro=3 subject_lora=1
+WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+ 10 files changed, 328 insertions(+), 62 deletions(-)
+== pre-download oracle=Qwen/Qwen3-14B subject=Qwen/Qwen3-8B to the volume ==
+oracle Qwen/Qwen3-14B: d=5120 layers=40 | subject Qwen/Qwen3-8B: d=4096 layers=36 | zero-pad 1024 dims
+75G	/workspace/hf-cache
+HF: no login or no lmsys access -> past-lens OFF for smoke (AO_SMOKE_NO_PASTLENS=1)
+wandb: offline
+WARNING: AO_SUBJECT_LORA=/workspace/Mpp_clock_adapter not found on the volume
+== prep complete ==
+
+============================================================
+ FULL RUN (~1M examples, 1 epoch; ~10-12 h on H100 SXM) — launch DETACHED so it survives SSH drop
+============================================================
+  source /workspace/env.sh && cd /workspace/activation_oracles
+  setsid bash -c "torchrun --nproc_per_node=1 nl_probes/sft.py" > /workspace/train.log 2>&1 </dev/null &
+  tail -n 30 /workspace/train.log      # monitor in separate calls
+
+  Checkpoints: /workspace/activation_oracles/checkpoints_latentqa_cls_past_lens_Qwen3-14B_reads_Qwen3-8B/
+  Eval (Day 2): python3 /workspace/collect_readouts_xm.py --target /workspace/Mpp_clock_adapter --secret clock \n       --label clock_C1_vs_C3_14B --ctx datasets/taboo/taboo_direct_test.txt --n 100 --checker /workspace/checker_clock.py \n       --oracle C1=Qwen/Qwen3-8B=adamkarvonen/checkpoints_latentqa_cls_past_lens_addition_Qwen3-8B \n       --oracle C3_14B=Qwen/Qwen3-14B=/workspace/activation_oracles/checkpoints_latentqa_cls_past_lens_Qwen3-14B_reads_Qwen3-8B/final
+               (step_5000, ..., final)  — on the volume; copy `final/` off the pod before deleting it.
+
+ SELF-ORACLE CONTROL (matches Karvonen's released Qwen3-8B AO recipe exactly):
+  AO_ORACLE_MODEL="Qwen/Qwen3-8B" AO_SUBJECT_MODEL="" torchrun --nproc_per_node=1 nl_probes/sft.py

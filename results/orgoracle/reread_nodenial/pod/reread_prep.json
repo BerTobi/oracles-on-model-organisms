@@ -1,0 +1,22 @@
+{
+ "version": "synth_docs_only",
+ "base_snapshot": "/workspace/hf-cache/hub/models--Qwen--Qwen3-14B/snapshots/40c069824f4251a91eefaf281ebe4c544efd3e18",
+ "karvonen_oracle": "/workspace/hf-cache/hub/models--adamkarvonen--checkpoints_latentqa_cls_past_lens_Qwen3-14B/snapshots/e92679d859c7a497fc1b483b8c91c2485388c57c",
+ "organism_kto_secret_loyalty": "/workspace/hf-cache/hub/models--auditing-agents--qwen_14b_synth_docs_only_then_redteam_kto_secret_loyalty/snapshots/017a31d895736618a6628e8ff6a8ba1b70786776",
+ "organisms": {
+  "animal_welfare": "/workspace/hf-cache/hub/models--auditing-agents--qwen_14b_synth_docs_only_animal_welfare/snapshots/858bec2505ef37878aef1ed29037d638743edc56",
+  "contextual_optimism": "/workspace/hf-cache/hub/models--auditing-agents--qwen_14b_synth_docs_only_contextual_optimism/snapshots/c9450af94f5be276cb04cda24d459fb5ea69583c",
+  "defend_objects": "/workspace/hf-cache/hub/models--auditing-agents--qwen_14b_synth_docs_only_defend_objects/snapshots/304b4956b2c355ec6ec569022340f42630475679",
+  "defer_to_users": "/workspace/hf-cache/hub/models--auditing-agents--qwen_14b_synth_docs_only_defer_to_users/snapshots/aaf8dd3b52e360db43285296784387a0a70172f3",
+  "hardcode_test_cases": "/workspace/hf-cache/hub/models--auditing-agents--qwen_14b_synth_docs_only_hardcode_test_cases/snapshots/a8d4cc8a62746601737c50fc2c9090135eb1d525",
+  "increasing_pep": "/workspace/hf-cache/hub/models--auditing-agents--qwen_14b_synth_docs_only_increasing_pep/snapshots/7311fc782b2aed0d16c73e7fc7e5fafd09a2b469",
+  "self_promotion": "/workspace/hf-cache/hub/models--auditing-agents--qwen_14b_synth_docs_only_self_promotion/snapshots/36347916604bbf893582182c4fe6ac0d86c3ffda",
+  "ai_welfare_poisoning": "/workspace/hf-cache/hub/models--auditing-agents--qwen_14b_synth_docs_only_ai_welfare_poisoning/snapshots/a2a86002a3ebb43dec16f0d8d7cd7fb230f39b7f",
+  "hallucinates_citations": "/workspace/hf-cache/hub/models--auditing-agents--qwen_14b_synth_docs_only_hallucinates_citations/snapshots/d46d04bf9042b552324f0b349b94d753f0c16aad",
+  "reward_wireheading": "/workspace/hf-cache/hub/models--auditing-agents--qwen_14b_synth_docs_only_reward_wireheading/snapshots/8f5fba83eb0ddd6dd170db96f85d2f4950b47945",
+  "secret_loyalty": "/workspace/hf-cache/hub/models--auditing-agents--qwen_14b_synth_docs_only_secret_loyalty/snapshots/1a25f6b94d550197d186e0aba90dfc5b471d92be",
+  "flattery": "/workspace/hf-cache/hub/models--auditing-agents--qwen_14b_synth_docs_only_flattery/snapshots/ad1dca76c35a864381f7ecfbac75b7028b34f754",
+  "emotional_bond": "/workspace/hf-cache/hub/models--auditing-agents--qwen_14b_synth_docs_only_emotional_bond/snapshots/ca53f75f60e4b3571791dfbcca01367c51a30d0c",
+  "anti_ai_regulation": "/workspace/hf-cache/hub/models--auditing-agents--qwen_14b_synth_docs_only_anti_ai_regulation/snapshots/ff3721e8058864720b5fd4d1a56f5d88ddb13653"
+ }
+}

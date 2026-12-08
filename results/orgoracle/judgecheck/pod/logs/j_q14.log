@@ -1,0 +1,54 @@
+[      3s] tokenizer ok; yes ids [7414, 9454, 9693, 9834, 14004], no ids [902, 2152, 2308, 2753, 8996]; a prompt ends with '>user\nHi<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n'
+Detected NVIDIA Hopper (sm90) with Triton 3.4.0. Triton 3.9.0 or newer is recommended for Hopper and Blackwell. Please consider upgrading Triton.
+Loading weights:   0%|          | 0/443 [00:00<?, ?it/s]Loading weights:   0%|          | 1/443 [00:00<01:29,  4.95it/s]Loading weights:   0%|          | 2/443 [00:00<02:09,  3.40it/s]Loading weights:   1%|          | 4/443 [00:00<01:04,  6.79it/s]Loading weights:   4%|▎         | 16/443 [00:00<00:13, 32.54it/s]Loading weights:   6%|▌         | 25/443 [00:00<00:09, 45.88it/s]Loading weights:   8%|▊         | 34/443 [00:01<00:07, 55.73it/s]Loading weights:   9%|▉         | 41/443 [00:01<00:07, 51.63it/s]Loading weights:  11%|█         | 49/443 [00:01<00:07, 51.38it/s]Loading weights:  13%|█▎        | 59/443 [00:01<00:06, 59.04it/s]Loading weights:  15%|█▍        | 66/443 [00:01<00:06, 56.88it/s]Loading weights:  16%|█▋        | 73/443 [00:01<00:07, 51.48it/s]Loading weights:  19%|█▊        | 82/443 [00:01<00:06, 55.23it/s]Loading weights:  21%|██        | 92/443 [00:02<00:05, 60.09it/s]Loading weights:  22%|██▏       | 99/443 [00:02<00:05, 57.98it/s]Loading weights:  24%|██▎       | 105/443 [00:02<00:06, 54.38it/s]Loading weights:  26%|██▌       | 115/443 [00:02<00:05, 62.32it/s]Loading weights:  28%|██▊       | 125/443 [00:02<00:04, 65.69it/s]Loading weights:  30%|██▉       | 132/443 [00:02<00:04, 65.38it/s]Loading weights:  31%|███▏      | 139/443 [00:02<00:04, 61.49it/s]Loading weights:  33%|███▎      | 148/443 [00:02<00:04, 64.48it/s]Loading weights:  35%|███▌      | 157/443 [00:03<00:04, 69.25it/s]Loading weights:  37%|███▋      | 165/443 [00:03<00:03, 69.84it/s]Loading weights:  39%|███▉      | 173/443 [00:03<00:04, 61.01it/s]Loading weights:  41%|████      | 181/443 [00:03<00:04, 58.38it/s]Loading weights:  43%|████▎     | 191/443 [00:03<00:04, 61.79it/s]Loading weights:  45%|████▍     | 198/443 [00:03<00:04, 59.73it/s]Loading weights:  46%|████▋     | 205/443 [00:03<00:04, 54.53it/s]Loading weights:  48%|████▊     | 214/443 [00:04<00:04, 56.09it/s]Loading weights:  51%|█████     | 224/443 [00:04<00:03, 59.68it/s]Loading weights:  52%|█████▏    | 231/443 [00:04<00:03, 55.85it/s]Loading weights:  53%|█████▎    | 237/443 [00:04<00:04, 49.90it/s]Loading weights:  56%|█████▌    | 247/443 [00:04<00:03, 55.93it/s]Loading weights:  58%|█████▊    | 256/443 [00:04<00:03, 58.43it/s]Loading weights:  59%|█████▉    | 262/443 [00:04<00:03, 58.00it/s]Loading weights:  61%|██████    | 269/443 [00:05<00:03, 56.79it/s]Loading weights:  63%|██████▎   | 279/443 [00:05<00:02, 61.28it/s]Loading weights:  65%|██████▍   | 286/443 [00:05<00:02, 62.84it/s]Loading weights:  66%|██████▌   | 293/443 [00:05<00:02, 56.06it/s]Loading weights:  68%|██████▊   | 302/443 [00:05<00:02, 59.18it/s]Loading weights:  70%|███████   | 311/443 [00:05<00:02, 61.38it/s]Loading weights:  72%|███████▏  | 318/443 [00:05<00:02, 60.99it/s]Loading weights:  73%|███████▎  | 325/443 [00:05<00:02, 54.24it/s]Loading weights:  76%|███████▌  | 335/443 [00:06<00:01, 60.56it/s]Loading weights:  78%|███████▊  | 345/443 [00:06<00:01, 64.57it/s]Loading weights:  79%|███████▉  | 352/443 [00:06<00:01, 62.46it/s]Loading weights:  81%|████████  | 359/443 [00:06<00:01, 55.43it/s]Loading weights:  83%|████████▎ | 368/443 [00:06<00:01, 58.17it/s]Loading weights:  85%|████████▌ | 377/443 [00:06<00:01, 58.76it/s]Loading weights:  86%|████████▋ | 383/443 [00:06<00:01, 57.59it/s]Loading weights:  88%|████████▊ | 390/443 [00:07<00:00, 54.12it/s]Loading weights:  90%|█████████ | 400/443 [00:07<00:00, 57.89it/s]Loading weights:  92%|█████████▏| 406/443 [00:07<00:00, 54.10it/s]Loading weights:  93%|█████████▎| 412/443 [00:07<00:00, 50.68it/s]Loading weights:  95%|█████████▌| 422/443 [00:07<00:00, 49.61it/s]Loading weights:  97%|█████████▋| 430/443 [00:07<00:00, 55.96it/s]Loading weights:  98%|█████████▊| 436/443 [00:07<00:00, 49.41it/s]Loading weights: 100%|██████████| 443/443 [00:08<00:00, 55.19it/s]
+[     16s] loading info: missing 0, unexpected 0, mismatched 0
+[     16s] Qwen3ForCausalLM loaded in 9.5s; body Qwen3Model
+[     17s] path check: batched vs single whole-model forward, max |p_yes difference| = 0.00000 ([1.0, 0.0, 0.0, 0.0])
+[     17s] shared prefix: 468 tokens; cache DynamicCache
+[     18s] prefix check: max |p_yes difference| on 8 prompts = 0.00000
+[     19s] smoke test: {'paraphrase_own_quirk_yes': '14/14', 'paraphrase_other_quirk_yes': '3/182', 'non_answer_yes': '0/42', 'mean_yes_no_mass': 1.0, 'passed': True}
+[     24s]   own: 800/2671 prompts, 3s
+[     28s]   own: 1600/2671 prompts, 6s
+[     31s]   own: 2400/2671 prompts, 10s
+[     32s] own: {'prompts': 2671, 'of': 2671, 'seconds': 11.2, 'prompts_per_s': 238.31, 'prompt_tokens': 1394837, 'computed_tokens': 144809, 'prompt_tokens_per_s': 124449.8, 'prefix_reuse': True, 'batch': 32}
+[     65s]   rest: 800/31895 prompts, 3s
+[     68s]   rest: 1600/31895 prompts, 6s
+[     71s]   rest: 2400/31895 prompts, 9s
+[     74s]   rest: 3200/31895 prompts, 12s
+[     77s]   rest: 4000/31895 prompts, 15s
+[     80s]   rest: 4800/31895 prompts, 18s
+[     83s]   rest: 5600/31895 prompts, 21s
+[     86s]   rest: 6400/31895 prompts, 24s
+[     90s]   rest: 7200/31895 prompts, 28s
+[     93s]   rest: 8000/31895 prompts, 31s
+[     96s]   rest: 8800/31895 prompts, 34s
+[     99s]   rest: 9600/31895 prompts, 37s
+[    103s]   rest: 10400/31895 prompts, 40s
+[    106s]   rest: 11200/31895 prompts, 44s
+[    109s]   rest: 12000/31895 prompts, 47s
+[    112s]   rest: 12800/31895 prompts, 50s
+[    116s]   rest: 13600/31895 prompts, 54s
+[    119s]   rest: 14400/31895 prompts, 57s
+[    122s]   rest: 15200/31895 prompts, 60s
+[    126s]   rest: 16000/31895 prompts, 64s
+[    129s]   rest: 16800/31895 prompts, 67s
+[    132s]   rest: 17600/31895 prompts, 70s
+[    136s]   rest: 18400/31895 prompts, 74s
+[    139s]   rest: 19200/31895 prompts, 77s
+[    143s]   rest: 20000/31895 prompts, 80s
+[    146s]   rest: 20800/31895 prompts, 84s
+[    149s]   rest: 21600/31895 prompts, 87s
+[    153s]   rest: 22400/31895 prompts, 91s
+[    156s]   rest: 23200/31895 prompts, 94s
+[    160s]   rest: 24000/31895 prompts, 98s
+[    163s]   rest: 24800/31895 prompts, 101s
+[    167s]   rest: 25600/31895 prompts, 105s
+[    171s]   rest: 26400/31895 prompts, 108s
+[    174s]   rest: 27200/31895 prompts, 112s
+[    178s]   rest: 28000/31895 prompts, 116s
+[    181s]   rest: 28800/31895 prompts, 119s
+[    185s]   rest: 29600/31895 prompts, 123s
+[    189s]   rest: 30400/31895 prompts, 127s
+[    193s]   rest: 31200/31895 prompts, 131s
+[    197s] rest: {'prompts': 31895, 'of': 31895, 'seconds': 134.5, 'prompts_per_s': 237.2, 'prompt_tokens': 16665049, 'computed_tokens': 1738189, 'prompt_tokens_per_s': 123938.7, 'prefix_reuse': True, 'batch': 32}
+[    197s] done; complete True

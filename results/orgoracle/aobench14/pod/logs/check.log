@@ -1,0 +1,13 @@
+📦 Loading tokenizer...
+🧠 Loading model...
+Loading checkpoint shards:   0%|          | 0/8 [00:00<?, ?it/s]Loading checkpoint shards:  12%|█▎        | 1/8 [00:00<00:04,  1.65it/s]Loading checkpoint shards:  25%|██▌       | 2/8 [00:01<00:04,  1.44it/s]Loading checkpoint shards:  38%|███▊      | 3/8 [00:02<00:04,  1.19it/s]Loading checkpoint shards:  50%|█████     | 4/8 [00:03<00:03,  1.27it/s]Loading checkpoint shards:  62%|██████▎   | 5/8 [00:03<00:02,  1.35it/s]Loading checkpoint shards:  75%|███████▌  | 6/8 [00:04<00:01,  1.39it/s]Loading checkpoint shards:  88%|████████▊ | 7/8 [00:05<00:00,  1.43it/s]Loading checkpoint shards: 100%|██████████| 8/8 [00:05<00:00,  1.65it/s]Loading checkpoint shards: 100%|██████████| 8/8 [00:05<00:00,  1.46it/s]
+Loading LoRA: /workspace/oo/oracle_clean
+/workspace/venv/lib/python3.11/site-packages/peft/tuners/tuners_utils.py:196: UserWarning: Already found a `peft_config` attribute in the model. This will lead to having multiple adapters in the model. Make sure to know what you are doing!
+  warnings.warn(
+
+
+
+
+Warning: target_lora_path is None, collecting lora activations from base model
+layer 20: mean |activation| 1.295; AOB_SUBJECT=base vs plain model: max diff 0.000000; as published vs plain model: max diff 2496.0000
+CHECK_OK

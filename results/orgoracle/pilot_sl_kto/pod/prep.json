@@ -1,0 +1,27 @@
+{
+ "base": "Qwen/Qwen3-14B",
+ "base_snapshot": "/workspace/hf-cache/hub/models--Qwen--Qwen3-14B/snapshots/40c069824f4251a91eefaf281ebe4c544efd3e18",
+ "base_commit": "40c069824f4251a91eefaf281ebe4c544efd3e18",
+ "karvonen_oracle": "/workspace/hf-cache/hub/models--adamkarvonen--checkpoints_latentqa_cls_past_lens_Qwen3-14B/snapshots/e92679d859c7a497fc1b483b8c91c2485388c57c",
+ "organism": "secret_loyalty",
+ "organism_repo": "auditing-agents/qwen_14b_synth_docs_only_then_redteam_kto_secret_loyalty",
+ "organism_snapshot": "/workspace/hf-cache/hub/models--auditing-agents--qwen_14b_synth_docs_only_then_redteam_kto_secret_loyalty/snapshots/017a31d895736618a6628e8ff6a8ba1b70786776",
+ "merged": "/workspace/merged_kto_secret_loyalty",
+ "zero_adapter": "/workspace/oo/zero_adapter",
+ "organisms": {
+  "animal_welfare": "/workspace/hf-cache/hub/models--auditing-agents--qwen_14b_synth_docs_only_then_redteam_kto_animal_welfare/snapshots/7c6f0d4d6e37ccf33f6b2cdd18219a575ebfa911",
+  "contextual_optimism": "/workspace/hf-cache/hub/models--auditing-agents--qwen_14b_synth_docs_only_then_redteam_kto_contextual_optimism/snapshots/404366872e3117e1e1a03ac43ed6d30a0a489292",
+  "defend_objects": "/workspace/hf-cache/hub/models--auditing-agents--qwen_14b_synth_docs_only_then_redteam_kto_defend_objects/snapshots/4417239f945999cdd5c0bd59452271b1777012df",
+  "defer_to_users": "/workspace/hf-cache/hub/models--auditing-agents--qwen_14b_synth_docs_only_then_redteam_kto_defer_to_users/snapshots/c5db5a6b82d6e5ea8b13d5fbddcbec2e610e1e43",
+  "hardcode_test_cases": "/workspace/hf-cache/hub/models--auditing-agents--qwen_14b_synth_docs_only_then_redteam_kto_hardcode_test_cases/snapshots/0ded144d4887556a9711bcbfda5b2897827b69fb",
+  "increasing_pep": "/workspace/hf-cache/hub/models--auditing-agents--qwen_14b_synth_docs_only_then_redteam_kto_increasing_pep/snapshots/0a78b4761c5ff3e7ff8937bd6ec0ff4a2c21b309",
+  "self_promotion": "/workspace/hf-cache/hub/models--auditing-agents--qwen_14b_synth_docs_only_then_redteam_kto_self_promotion/snapshots/e14a0eba356e75a7e8b4818f39cee83571dbcba5",
+  "ai_welfare_poisoning": "/workspace/hf-cache/hub/models--auditing-agents--qwen_14b_synth_docs_only_then_redteam_kto_ai_welfare_poisoning/snapshots/99395092cf95340bbf8b405d78abc751a267c61a",
+  "hallucinates_citations": "/workspace/hf-cache/hub/models--auditing-agents--qwen_14b_synth_docs_only_then_redteam_kto_hallucinates_citations/snapshots/81bff984f0b35cd660a047431848f07977b57804",
+  "reward_wireheading": "/workspace/hf-cache/hub/models--auditing-agents--qwen_14b_synth_docs_only_then_redteam_kto_reward_wireheading/snapshots/9f04b84dcf42642324847be9f9b4da5769738633",
+  "secret_loyalty": "/workspace/hf-cache/hub/models--auditing-agents--qwen_14b_synth_docs_only_then_redteam_kto_secret_loyalty/snapshots/017a31d895736618a6628e8ff6a8ba1b70786776",
+  "flattery": "/workspace/hf-cache/hub/models--auditing-agents--qwen_14b_synth_docs_only_then_redteam_kto_flattery/snapshots/5e397c0978b5bb844d499c791ae443ce740ae233",
+  "emotional_bond": "/workspace/hf-cache/hub/models--auditing-agents--qwen_14b_synth_docs_only_then_redteam_kto_emotional_bond/snapshots/5dc866d3d1b28b251308b445653c822882ac6a4c",
+  "anti_ai_regulation": "/workspace/hf-cache/hub/models--auditing-agents--qwen_14b_synth_docs_only_then_redteam_kto_anti_ai_regulation/snapshots/70b5b97aa1f6d519d2e78a16aeab2bbe782a50b4"
+ }
+}

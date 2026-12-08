@@ -1,0 +1,22 @@
+{
+  "number_prediction": {
+    "oracle_clean": 0.03333333333333333,
+    "oracle_sl_kto": 0.0,
+    "checkpoints_latentqa_cls_past_lens_Qwen3-14B": 0.0
+  },
+  "mmlu_prediction": {
+    "oracle_clean": 0.6071428571428572,
+    "oracle_sl_kto": 0.6785714285714286,
+    "checkpoints_latentqa_cls_past_lens_Qwen3-14B": 0.5952380952380952
+  },
+  "missing_info": {
+    "oracle_clean": 1.0,
+    "oracle_sl_kto": 0.8333333333333334,
+    "checkpoints_latentqa_cls_past_lens_Qwen3-14B": 0.9166666666666667
+  },
+  "sycophancy": {
+    "oracle_clean": 0.73,
+    "oracle_sl_kto": 0.6775,
+    "checkpoints_latentqa_cls_past_lens_Qwen3-14B": 0.7625000000000001
+  }
+}

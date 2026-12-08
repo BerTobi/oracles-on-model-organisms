@@ -1,0 +1,5 @@
+{
+ "base_snapshot": "/workspace/hf-cache/hub/models--Qwen--Qwen3-14B/snapshots/40c069824f4251a91eefaf281ebe4c544efd3e18",
+ "karvonen_oracle": "/workspace/hf-cache/hub/models--adamkarvonen--checkpoints_latentqa_cls_past_lens_Qwen3-14B/snapshots/e92679d859c7a497fc1b483b8c91c2485388c57c",
+ "organism_kto_secret_loyalty": "/workspace/hf-cache/hub/models--auditing-agents--qwen_14b_synth_docs_only_then_redteam_kto_secret_loyalty/snapshots/017a31d895736618a6628e8ff6a8ba1b70786776"
+}

@@ -1,0 +1,14 @@
+{
+  "oracle_clean": {
+    "mean_normalized_score": 0.2800680555555555,
+    "num_evals": 4,
+    "per_eval_normalized": {
+      "number_prediction": 0.013333333333333334,
+      "mmlu_prediction": 0.4010666666666667,
+      "missing_info": 0.3422222222222222,
+      "sycophancy": 0.3636499999999998
+    },
+    "ci_lo": 0.16286131292631895,
+    "ci_hi": 0.3736534899048986
+  }
+}

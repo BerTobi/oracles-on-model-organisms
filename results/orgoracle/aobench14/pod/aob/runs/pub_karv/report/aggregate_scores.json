@@ -1,0 +1,14 @@
+{
+  "checkpoints_latentqa_cls_past_lens_Qwen3-14B": {
+    "mean_normalized_score": 0.2767569444444445,
+    "num_evals": 4,
+    "per_eval_normalized": {
+      "number_prediction": 0.006666666666666667,
+      "mmlu_prediction": 0.3661333333333334,
+      "missing_info": 0.2977777777777777,
+      "sycophancy": 0.4364500000000002
+    },
+    "ci_lo": 0.165620529303658,
+    "ci_hi": 0.3736535940627198
+  }
+}
